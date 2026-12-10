@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hosanna UI Standards"
+  short_description: "Apply shared Hosanna architectural rules"
+  default_prompt: "Use $hosanna-ui-standards to identify the applicable architecture rules for this Hosanna UI task."

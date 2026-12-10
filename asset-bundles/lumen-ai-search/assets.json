@@ -1,0 +1,59 @@
+{
+  "assets": [
+    {
+      "key": "content/lumen-wow-content.json",
+      "fileName": "content/lumen-wow-content.json",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/backdrops/forest-whispers.jpg",
+      "fileName": "images/collection-view-wow/backdrops/forest-whispers.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/backdrops/glacial-cave.jpg",
+      "fileName": "images/collection-view-wow/backdrops/glacial-cave.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/backdrops/ocean-luminescence.jpg",
+      "fileName": "images/collection-view-wow/backdrops/ocean-luminescence.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/backdrops/urban-reflections.jpg",
+      "fileName": "images/collection-view-wow/backdrops/urban-reflections.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/cards/landscape/forest-whispers.jpg",
+      "fileName": "images/collection-view-wow/cards/landscape/forest-whispers.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/cards/landscape/glacial-cave.jpg",
+      "fileName": "images/collection-view-wow/cards/landscape/glacial-cave.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/cards/landscape/ocean-luminescence.jpg",
+      "fileName": "images/collection-view-wow/cards/landscape/ocean-luminescence.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/cards/landscape/urban-reflections.jpg",
+      "fileName": "images/collection-view-wow/cards/landscape/urban-reflections.jpg",
+      "required": true
+    },
+    {
+      "key": "images/masks/product-page-mask-fhd.png",
+      "fileName": "images/masks/product-page-mask-fhd.png",
+      "required": true
+    },
+    {
+      "key": "images/masks/product-page-mask-hd.png",
+      "fileName": "images/masks/product-page-mask-hd.png",
+      "required": true
+    }
+  ]
+}

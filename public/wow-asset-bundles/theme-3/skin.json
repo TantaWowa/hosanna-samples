@@ -1,0 +1,21 @@
+{
+  "id": "theme-3",
+  "layout": "dock",
+  "brand": "AFTERIMAGE_",
+  "edition": "LIVE CULTURE  /  CITY 03",
+  "eyebrow": "SOUND / MOTION / ARCHITECTURE AFTER DARK",
+  "title": "MOVE THROUGH\nTHE FUTURE",
+  "description": "A continuous signal of new music, lucid architecture, and nocturnal movement—broadcast from the city that refuses to stand still.",
+  "cta": "ENTER LIVE CHANNEL  /  PLAY",
+  "accent": "#C9FF21",
+  "foreground": "#F2F5FF",
+  "muted": "#9EB4E8",
+  "surface": "#06103DEB",
+  "overlay": "#0207228F",
+  "menu": ["FEED", "LIVE", "FREQUENCIES"],
+  "stories": [
+    { "title": "RED SUN / BLUE HOUR", "meta": "VISUAL MIX / 18:42" },
+    { "title": "VELOCITY STUDIES", "meta": "ARCHITECTURE / 08" },
+    { "title": "NIGHT LINE", "meta": "LIVE SET / 55 MIN" }
+  ]
+}

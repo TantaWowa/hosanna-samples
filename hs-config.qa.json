@@ -1,0 +1,16 @@
+{
+  "environment": "qa",
+  "debugFlagsSource": "debug-flags.qa.json",
+  "features": {
+    "remoteDebug": true,
+    "verboseLogging": false,
+    "mockServices": false,
+    "uiInspector": false,
+    "performanceMonitoring": true
+  },
+  "build": {
+    "sourcemaps": true,
+    "minify": false,
+    "optimize": false
+  }
+}

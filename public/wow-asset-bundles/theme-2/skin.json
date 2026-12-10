@@ -1,0 +1,21 @@
+{
+  "id": "theme-2",
+  "layout": "editorial",
+  "brand": "FIELDWORK",
+  "edition": "THE LIVING ATLAS  /  ISSUE 07",
+  "eyebrow": "JOURNEYS, ECOLOGY & THE ART OF LOOKING CLOSER",
+  "title": "Wild places.\nQuiet stories.",
+  "description": "Follow the river into landscapes shaped by wind, water, and memory. A hand-picked journal of intimate expeditions and the people protecting what still grows wild.",
+  "cta": "Open this week's field notes",
+  "accent": "#D94F2B",
+  "foreground": "#17382B",
+  "muted": "#536A5E",
+  "surface": "#F4E8C9EB",
+  "overlay": "#F8EFD7A8",
+  "menu": ["Journal", "Expeditions", "Species"],
+  "stories": [
+    { "title": "Where rivers remember", "meta": "8 minute read" },
+    { "title": "The red escarpment", "meta": "Field film / 24 min" },
+    { "title": "A language of leaves", "meta": "Botanical notes" }
+  ]
+}

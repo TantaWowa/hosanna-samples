@@ -1,0 +1,29 @@
+{
+  "assets": [
+    {
+      "key": "images/lumen-language/hero-explorers.png",
+      "fileName": "images/lumen-language/hero-explorers.png",
+      "required": true
+    },
+    {
+      "key": "images/lumen-language/story-lantern-market.png",
+      "fileName": "images/lumen-language/story-lantern-market.png",
+      "required": true
+    },
+    {
+      "key": "images/lumen-language/story-rainy-library.png",
+      "fileName": "images/lumen-language/story-rainy-library.png",
+      "required": true
+    },
+    {
+      "key": "images/lumen-language/story-rooftop-garden.png",
+      "fileName": "images/lumen-language/story-rooftop-garden.png",
+      "required": true
+    },
+    {
+      "key": "images/lumen-language/story-sunlit-bakery.png",
+      "fileName": "images/lumen-language/story-sunlit-bakery.png",
+      "required": true
+    }
+  ]
+}

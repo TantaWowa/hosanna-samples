@@ -1,0 +1,666 @@
+{
+  "componentType": "CollectionView",
+  "content": [
+    {
+      "id": "product-hero-program!en!381-378381",
+      "settingsKey": "product.hero",
+      "data": {
+        "programType": "single",
+        "programId": "program!en!381-378381",
+        "imageSet": {
+          "fhd": "pkg:/assets/images/sampleApps/detailsScreen/pexels-pixabay-460672.jpg",
+          "hd": "pkg:/assets/images/sampleApps/detailsScreen/pexels-pixabay-460672.jpg"
+        },
+        "genres": "Movie, Special",
+        "trailerVideo": null,
+        "previewVideo": null,
+        "medium": "video",
+        "contentId": "episode!en!381-378381",
+        "episodeNumber": null,
+        "title": "London",
+        "season": null,
+        "shortDescription": "Explore the vibrant streets of London, where history and modernity collide in a captivating tale of culture and discovery.",
+        "longDescription": "Journey through London’s iconic landmarks and hidden gems, as this story unveils the city’s rich history, diverse culture, and the dreams of its inhabitants, set against the backdrop of the Thames and bustling city life.",
+        "releaseDate": "2022-02-27T03:00:00Z",
+        "duration": "58m",
+        "mediaEnd": 3427,
+        "rating": "TV-MA",
+        "cc": false,
+        "tags": [
+          {
+            "text": "58m",
+            "styleKey": "controls.ProgramTag.noBorder"
+          },
+          {
+            "text": "Movie,  Special",
+            "styleKey": "controls.ProgramTag.noBorder"
+          },
+          {
+            "text": "HD",
+            "styleKey": "controls.ProgramTag.border"
+          },
+          {
+            "text": "TV-MA",
+            "styleKey": "controls.ProgramTag.border"
+          }
+        ]
+      },
+      "items": [ ]
+    },
+    {
+      "id": "product-tabs-program!en!381-378381",
+      "settingsKey": "tabs.horizontal",
+      "data": [ ],
+      "items": [
+        {
+          "id": "program!en!LRP-episodes-tab",
+          "settingsKey": "product.tab",
+          "viewType": "tab.episodes",
+          "data": {
+            "title": "Episodes"
+          },
+          "items": [
+            {
+              "id": "program!en!LRP-episodes",
+              "settingsKey": "product.episodes",
+              "data": { },
+              "items": [
+                {
+                  "id": "program!en!LRP-seasons",
+                  "settingsKey": "tab.seasons",
+                  "data": { },
+                  "items": [
+                    {
+                      "id": "program!en!LRP-season-2025",
+                      "settingsKey": "tab.season",
+                      "data": {
+                        "title": "Season 2025"
+                      },
+                      "items": [
+                        {
+                          "id": "program!en!LRP-season-2025-episodes",
+                          "settingsKey": "product.lists.episodes",
+                          "data": { },
+                          "items": [
+                            {
+                              "contentId": "episode!en!LRP00212",
+                              "episodeNumber": null,
+                              "title": "Exploring London’s Spiritual Heritage",
+                              "season": 0,
+                              "shortDescription": "Discover how London’s historic churches and spiritual landmarks shape the city’s cultural identity.",
+                              "releaseDate": "2025-05-07T05:00:00Z",
+                              "duration": "1h 6m",
+                              "mediaEnd": 3948,
+                              "rating": "",
+                              "cc": false,
+                              "imageSet": {
+                                "fhd": "https://via.assets.so/movie.png?id=81&q=95&w=360&h=360",
+                                "hd": "https://via.assets.so/movie.png?id=42&q=95&w=360&h=360"
+                              },
+                              "tags": [
+                                {
+                                  "text": "HD",
+                                  "styleKey": "controls.ProgramTag.border"
+                                }
+                              ],
+                              "heading": {
+                                "text": "{{locale.programs.releaseDate|1746594000000}}",
+                                "styleKey": "controls.Label.episodeHeading"
+                              },
+                              "heroHeading": {
+                                "text": [
+                                  "{{locale.programs.releaseDate|1746594000000}}",
+                                  ": Exploring London’s Spiritual Heritage"
+                                ],
+                                "styleKey": "controls.Label.heroEpisodeHeading"
+                              }
+                            },
+                            {
+                              "contentId": "episode!en!LRP00211",
+                              "episodeNumber": null,
+                              "title": "London’s Medical Innovators",
+                              "season": 0,
+                              "shortDescription": "Uncover the stories of London’s pioneering doctors and their groundbreaking contributions to medicine.",
+                              "releaseDate": "2025-05-05T05:00:00Z",
+                              "imageSet": {
+                                "fhd": "https://via.assets.so/movie.png?id=82&q=95&w=360&h=360",
+                                "hd": "https://via.assets.so/movie.png?id=42&q=95&w=360&h=360"
+                              },
+                              "duration": "1h 18m",
+                              "mediaEnd": 4707,
+                              "rating": "",
+                              "cc": false,
+                              "tags": [
+                                {
+                                  "text": "HD",
+                                  "styleKey": "controls.ProgramTag.border"
+                                }
+                              ],
+                              "heading": {
+                                "text": "{{locale.programs.releaseDate|1746421200000}}",
+                                "styleKey": "controls.Label.episodeHeading"
+                              },
+                              "heroHeading": {
+                                "text": [
+                                  "{{locale.programs.releaseDate|1746421200000}}",
+                                  ": London’s Medical Innovators"
+                                ],
+                                "styleKey": "controls.Label.heroEpisodeHeading"
+                              }
+                            },
+                            {
+                              "contentId": "episode!en!LRP00210",
+                              "episodeNumber": null,
+                              "title": "Health and Wellness in London",
+                              "season": 0,
+                              "shortDescription": "Learn about London’s holistic approaches to health, from ancient remedies to modern wellness practices.",
+                              "releaseDate": "2025-05-01T05:00:00Z",
+                              "imageSet": {
+                                "fhd": "https://via.assets.so/movie.png?id=83&q=95&w=360&h=360",
+                                "hd": "https://via.assets.so/movie.png?id=42&q=95&w=360&h=360"
+                              },
+                              "duration": "1h 13m",
+                              "mediaEnd": 4369,
+                              "rating": "",
+                              "cc": false,
+                              "tags": [
+                                {
+                                  "text": "HD",
+                                  "styleKey": "controls.ProgramTag.border"
+                                }
+                              ],
+                              "heading": {
+                                "text": "{{locale.programs.releaseDate|1746075600000}}",
+                                "styleKey": "controls.Label.episodeHeading"
+                              },
+                              "heroHeading": {
+                                "text": [
+                                  "{{locale.programs.releaseDate|1746075600000}}",
+                                  ": Health and Wellness in London"
+                                ],
+                                "styleKey": "controls.Label.heroEpisodeHeading"
+                              }
+                            },
+                            {
+                              "contentId": "episode!en!LRP00209",
+                              "episodeNumber": null,
+                              "title": "London’s Festive Traditions",
+                              "season": 0,
+                              "shortDescription": "Celebrate London’s vibrant festivals, from Notting Hill Carnival to the Christmas markets.",
+                              "releaseDate": "2025-04-28T05:00:00Z",
+                              "imageSet": {
+                                "fhd": "https://via.assets.so/movie.png?id=84&q=95&w=360&h=360",
+                                "hd": "https://via.assets.so/movie.png?id=42&q=95&w=360&h=360"
+                              },
+                              "duration": "9m",
+                              "mediaEnd": 524,
+                              "rating": "",
+                              "cc": false,
+                              "tags": [
+                                {
+                                  "text": "HD",
+                                  "styleKey": "controls.ProgramTag.border"
+                                }
+                              ],
+                              "heading": {
+                                "text": "{{locale.programs.releaseDate|1745816400000}}",
+                                "styleKey": "controls.Label.episodeHeading"
+                              },
+                              "headerHeading": {
+                                "text": [
+                                  "{{locale.programs.releaseDate|1745816400000}}",
+                                  ": London’s Festive Traditions"
+                                ],
+                                "styleKey": "controls.Label.heroEpisodeHeading"
+                              }
+                            },
+                            {
+                              "contentId": "episode!en!LRP00208",
+                              "episodeNumber": null,
+                              "title": "Literary London",
+                              "season": 0,
+                              "shortDescription": "Dive into London’s literary history, from Shakespeare’s Globe to the haunts of modern authors.",
+                              "releaseDate": "2025-04-23T05:00:00Z",
+                              "imageSet": {
+                                "fhd": "https://via.assets.so/movie.png?id=85&q=95&w=360&h=360",
+                                "hd": "https://via.assets.so/movie.png?id=42&q=95&w=360&h=360"
+                              },
+                              "duration": "1h 19m",
+                              "mediaEnd": 4715,
+                              "rating": "",
+                              "cc": false,
+                              "tags": [
+                                {
+                                  "text": "HD",
+                                  "styleKey": "controls.ProgramTag.border"
+                                }
+                              ],
+                              "heading": {
+                                "text": "{{locale.programs.releaseDate|1745384400000}}",
+                                "styleKey": "controls.Label.episodeHeading"
+                              },
+                              "heroHeading": {
+                                "text": [
+                                  "{{locale.programs.releaseDate|1745384400000}}",
+                                  ": Literary London"
+                                ],
+                                "styleKey": "controls.Label.heroEpisodeHeading"
+                              }
+                            },
+                            {
+                              "contentId": "episode!en!LRP00207",
+                              "episodeNumber": null,
+                              "title": "London Family Life",
+                              "season": 0,
+                              "shortDescription": "Meet a London family sharing their tips for thriving in the city’s dynamic environment.",
+                              "releaseDate": "2025-04-21T05:00:00Z",
+                              "imageSet": {
+                                "fhd": "https://via.assets.so/movie.png?id=86&q=95&w=360&h=360",
+                                "hd": "https://via.assets.so/movie.png?id=42&q=95&w=360&h=360"
+                              },
+                              "duration": "57m",
+                              "mediaEnd": 3393,
+                              "rating": "",
+                              "cc": false,
+                              "tags": [
+                                {
+                                  "text": "HD",
+                                  "styleKey": "controls.ProgramTag.border"
+                                }
+                              ],
+                              "heading": {
+                                "text": "{{locale.programs.releaseDate|1745211600000}}",
+                                "styleKey": "controls.Label.episodeHeading"
+                              },
+                              "heroHeading": {
+                                "text": [
+                                  "{{locale.programs.releaseDate|1745211600000}}",
+                                  ": London Family Life"
+                                ],
+                                "styleKey": "controls.Label.heroEpisodeHeading"
+                              }
+                            },
+                            {
+                              "contentId": "episode!en!LRP00206",
+                              "episodeNumber": null,
+                              "title": "London’s Scientific Minds",
+                              "season": 0,
+                              "shortDescription": "Explore the revolutionary scientific discoveries made in London, from Newton to modern innovators.",
+                              "releaseDate": "2025-04-17T05:00:00Z",
+                              "imageSet": {
+                                "fhd": "https://via.assets.so/movie.png?id=87&q=95&w=360&h=360",
+                                "hd": "https://via.assets.so/movie.png?id=42&q=95&w=360&h=360"
+                              },
+                              "duration": "1h 19m",
+                              "mediaEnd": 4740,
+                              "rating": "",
+                              "cc": false,
+                              "tags": [
+                                {
+                                  "text": "HD",
+                                  "styleKey": "controls.ProgramTag.border"
+                                }
+                              ],
+                              "heading": {
+                                "text": "{{locale.programs.releaseDate|1744866000000}}",
+                                "styleKey": "controls.Label.episodeHeading"
+                              },
+                              "heroHeading": {
+                                "text": [
+                                  "{{locale.programs.releaseDate|1744866000000}}",
+                                  ": London’s Scientific Minds"
+                                ],
+                                "styleKey": "controls.Label.heroEpisodeHeading"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "program!en!LRP-season-2024",
+                      "settingsKey": "tab.season",
+                      "data": {
+                        "title": "Season 2024"
+                      },
+                      "items": [
+                        {
+                          "id": "program!en!LRP-season-2024-episodes",
+                          "settingsKey": "product.lists.episodes",
+                          "data": { },
+                          "items": [
+                            {
+                              "contentId": "episode!en!LRP00176",
+                              "episodeNumber": null,
+                              "title": "London’s Spiritual Guides",
+                              "season": 0,
+                              "shortDescription": "Meet the spiritual leaders shaping London’s diverse religious landscape.",
+                              "releaseDate": "2024-12-30T06:00:00Z",
+                              "imageSet": {
+                                "fhd": "https://via.assets.so/movie.png?id=89&q=95&w=360&h=360",
+                                "hd": "https://via.assets.so/movie.png?id=42&q=95&w=360&h=360"
+                              },
+                              "duration": "1h 14m",
+                              "mediaEnd": 4425,
+                              "rating": "",
+                              "cc": false,
+                              "tags": [
+                                {
+                                  "text": "HD",
+                                  "styleKey": "controls.ProgramTag.border"
+                                }
+                              ],
+                              "heading": {
+                                "text": "{{locale.programs.releaseDate|1735538400000}}",
+                                "styleKey": "controls.Label.episodeHeading"
+                              },
+                              "heroHeading": {
+                                "text": [
+                                  "{{locale.programs.releaseDate|1735538400000}}",
+                                  ": London’s Spiritual Guides"
+                                ],
+                                "styleKey": "controls.Label.heroEpisodeHeading"
+                              }
+                            },
+                            {
+                              "contentId": "episode!en!LRP00175",
+                              "episodeNumber": null,
+                              "title": "London’s Investigative Journalists",
+                              "season": 0,
+                              "shortDescription": "Follow London’s fearless journalists as they uncover hidden truths in the city.",
+                              "releaseDate": "2024-12-26T06:00:00Z",
+                              "imageSet": {
+                                "fhd": "https://via.assets.so/movie.png?id=10&q=95&w=360&h=360",
+                                "hd": "https://via.assets.so/movie.png?id=42&q=95&w=360&h=360"
+                              },
+                              "duration": "1h 35m",
+                              "mediaEnd": 5656,
+                              "rating": "",
+                              "cc": false,
+                              "tags": [
+                                {
+                                  "text": "HD",
+                                  "styleKey": "controls.ProgramTag.border"
+                                }
+                              ],
+                              "heading": {
+                                "text": "{{locale.programs.releaseDate|1735192800000}}",
+                                "styleKey": "controls.Label.episodeHeading"
+                              },
+                              "heroHeading": {
+                                "text": [
+                                  "{{locale.programs.releaseDate|1735192800000}}",
+                                  ": London’s Investigative Journalists"
+                                ],
+                                "styleKey": "controls.Label.heroEpisodeHeading"
+                              }
+                            },
+                            {
+                              "contentId": "episode!en!LRP00174",
+                              "episodeNumber": null,
+                              "title": "London’s Historical Roots",
+                              "season": 0,
+                              "shortDescription": "Delve into the ancient history of London, from Roman times to the present day.",
+                              "releaseDate": "2024-12-23T06:00:00Z",
+                              "imageSet": {
+                                "fhd": "https://via.assets.so/movie.png?id=31&q=95&w=360&h=360",
+                                "hd": "https://via.assets.so/movie.png?id=42&q=95&w=360&h=360"
+                              },
+                              "duration": "1h 20m",
+                              "mediaEnd": 4743,
+                              "rating": "",
+                              "cc": false,
+                              "tags": [
+                                {
+                                  "text": "HD",
+                                  "styleKey": "controls.ProgramTag.border"
+                                }
+                              ],
+                              "heading": {
+                                "text": "{{locale.programs.releaseDate|1734933600000}}",
+                                "styleKey": "controls.Label.episodeHeading"
+                              },
+                              "heroHeading": {
+                                "text": [
+                                  "{{locale.programs.releaseDate|1734933600000}}",
+                                  ": London’s Historical Roots"
+                                ],
+                                "styleKey": "controls.Label.heroEpisodeHeading"
+                              }
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "program!en!381-378381-related-tab",
+          "settingsKey": "product.tab",
+          "viewType": "tab.related",
+          "data": {
+            "title": "Related"
+          },
+          "items": [
+            {
+              "id": "program!en!381-378381-related",
+              "settingsKey": "product.row.related",
+              "data": { },
+              "items": [
+                {
+                  "programId": "program_en_TFK",
+                  "title": "London for Kids?",
+                  "imageSet": {
+                    "fhd": "https://via.assets.so/movie.png?id=2&q=95&w=360&h=360",
+                    "hd": "https://via.assets.so/movie.png?id=3&q=95&w=360&h=360"
+                  }
+                },
+                {
+                  "programId": "program_en_QST",
+                  "title": "The London Quest",
+                  "imageSet": {
+                    "fhd": "https://via.assets.so/movie.png?id=5&q=95&w=360&h=360",
+                    "hd": "https://via.assets.so/movie.png?id=6&q=95&w=360&h=360"
+                  }
+                },
+                {
+                  "programId": "program_en_HOL",
+                  "title": "The Hour of London",
+                  "imageSet": {
+                    "fhd": "https://via.assets.so/movie.png?id=8&q=95&w=360&h=360",
+                    "hd": "https://via.assets.so/movie.png?id=9&q=95&w=360&h=360"
+                  }
+                },
+                {
+                  "programId": "program_en_CFM",
+                  "title": "The Case for London",
+                  "imageSet": {
+                    "fhd": "https://via.assets.so/movie.png?id=11&q=95&w=360&h=360",
+                    "hd": "https://via.assets.so/movie.png?id=12&q=95&w=360&h=360"
+                  }
+                },
+                {
+                  "programId": "program_en_381-381321",
+                  "title": "The Matter of London",
+                  "imageSet": {
+                    "fhd": "https://via.assets.so/movie.png?id=14&q=95&w=360&h=360",
+                    "hd": "https://via.assets.so/movie.png?id=15&q=95&w=360&h=360"
+                  }
+                },
+                {
+                  "programId": "program_en_381-378766",
+                  "title": "London's Love Conquers All",
+                  "imageSet": {
+                    "fhd": "https://via.assets.so/movie.png?id=17&q=95&w=360&h=360",
+                    "hd": "https://via.assets.so/movie.png?id=18&q=95&w=360&h=360"
+                  }
+                },
+                {
+                  "programId": "program_en_381-362060",
+                  "title": "Mother Cabrini in London",
+                  "imageSet": {
+                    "fhd": "https://via.assets.so/movie.png?id=20&q=95&w=360&h=360",
+                    "hd": "https://via.assets.so/movie.png?id=21&q=95&w=360&h=360"
+                  }
+                },
+                {
+                  "programId": "program_en_381-324338",
+                  "title": "Kateri in London",
+                  "imageSet": {
+                    "fhd": "https://via.assets.so/movie.png?id=23&q=95&w=360&h=360",
+                    "hd": "https://via.assets.so/movie.png?id=24&q=95&w=360&h=360"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "program!en!381-378381-extras-tab",
+          "settingsKey": "product.tab",
+          "viewType": "tab.extras",
+          "data": {
+            "title": "Extras"
+          },
+          "items": [
+            {
+              "id": "program!en!381-378381-extras",
+              "settingsKey": "product.grid.extras",
+              "data": { },
+              "items": [
+                {
+                  "programId": "program_en_IHS",
+                  "title": "In London's Sandals",
+                  "imageSet": {
+                    "fhd": "https://via.assets.so/movie.png?id=26&q=95&w=360&h=360",
+                    "hd": "https://via.assets.so/movie.png?id=27&q=95&w=360&h=360"
+                  }
+                },
+                {
+                  "programId": "program_en_381-381321",
+                  "title": "The Matter of London",
+                  "imageSet": {
+                    "fhd": "https://via.assets.so/movie.png?id=29&q=95&w=360&h=360",
+                    "hd": "https://via.assets.so/movie.png?id=30&q=95&w=360&h=360"
+                  }
+                },
+                {
+                  "programId": "program_en_UML",
+                  "title": "The Fourth Cup: London Edition",
+                  "imageSet": {
+                    "fhd": "https://via.assets.so/movie.png?id=32&q=95&w=360&h=360",
+                    "hd": "https://via.assets.so/movie.png?id=33&q=95&w=360&h=360"
+                  }
+                },
+                {
+                  "programId": "program_en_381-383080",
+                  "title": "To the Top: London’s Pier Giorgio Frassati",
+                  "imageSet": {
+                    "fhd": "https://via.assets.so/movie.png?id=35&q=95&w=360&h=360",
+                    "hd": "https://via.assets.so/movie.png?id=36&q=95&w=360&h=360"
+                  }
+                },
+                {
+                  "programId": "program_en_381-345731",
+                  "title": "The Man of London",
+                  "imageSet": {
+                    "fhd": "https://via.assets.so/movie.png?id=38&q=95&w=360&h=360",
+                    "hd": "https://via.assets.so/movie.png?id=39&q=95&w=360&h=360"
+                  }
+                },
+                {
+                  "programId": "program_en_381-381321",
+                  "title": "The Matter of London",
+                  "imageSet": {
+                    "fhd": "https://via.assets.so/movie.png?id=14&q=95&w=360&h=360",
+                    "hd": "https://via.assets.so/movie.png?id=15&q=95&w=360&h=360"
+                  }
+                },
+                {
+                  "programId": "program_en_381-378766",
+                  "title": "London's Love Conquers All",
+                  "imageSet": {
+                    "fhd": "https://via.assets.so/movie.png?id=17&q=95&w=360&h=360",
+                    "hd": "https://via.assets.so/movie.png?id=18&q=95&w=360&h=360"
+                  }
+                },
+                {
+                  "programId": "program_en_381-362060",
+                  "title": "Mother Cabrini in London",
+                  "imageSet": {
+                    "fhd": "https://via.assets.so/movie.png?id=20&q=95&w=360&h=360",
+                    "hd": "https://via.assets.so/movie.png?id=21&q=95&w=360&h=360"
+                  }
+                },
+                {
+                  "programId": "program_en_381-324338",
+                  "title": "Kateri in London",
+                  "imageSet": {
+                    "fhd": "https://via.assets.so/movie.png?id=23&q=95&w=360&h=360",
+                    "hd": "https://via.assets.so/movie.png?id=24&q=95&w=360&h=360"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "program!en!381-378381-details-tab",
+          "settingsKey": "product.tab",
+          "viewType": "tab.details",
+          "data": {
+            "title": "Details"
+          },
+          "items": [
+            {
+              "id": "program!en!381-378381-details",
+              "settingsKey": "product.details",
+              "data": {
+                "programType": "single",
+                "programId": "program!en!381-378381",
+                "imageSet": {
+                  "fhd": "https://via.assets.so/movie.png?id=41&q=95&w=360&h=360",
+                  "hd": "https://via.assets.so/movie.png?id=42&q=95&w=360&h=360"
+                },
+                "titleTreatment": "https://via.assets.so/movie.png?id=43&q=95&w=360&h=360",
+                "genres": "Movie, Special",
+                "trailerVideo": null,
+                "previewVideo": null,
+                "medium": "video",
+                "contentId": "episode!en!381-378381",
+                "episodeNumber": null,
+                "title": "London Calling",
+                "season": null,
+                "shortDescription": "Explore the vibrant streets of London, where history and modernity collide in a captivating tale of culture and discovery.",
+                "longDescription": "Journey through London’s iconic landmarks and hidden gems, as this story unveils the city’s rich history, diverse culture, and the dreams of its inhabitants, set against the backdrop of the Thames and bustling city life.",
+                "releaseDate": "2022-02-27T03:00:00Z",
+                "duration": "58m",
+                "mediaEnd": 3427,
+                "rating": "TV-MA",
+                "cc": false
+              },
+              "items": [
+                {
+                  "title": "Rating",
+                  "value": "TV-MA"
+                },
+                {
+                  "title": "Duration",
+                  "value": "58m"
+                },
+                {
+                  "title": "Genres",
+                  "value": "Movie\n Special"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

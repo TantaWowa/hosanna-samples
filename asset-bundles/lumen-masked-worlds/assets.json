@@ -1,0 +1,44 @@
+{
+  "assets": [
+    {
+      "key": "content/lumen-wow-content.json",
+      "fileName": "content/lumen-wow-content.json",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/masked-worlds/cloud-monastery.jpg",
+      "fileName": "images/collection-view-wow/masked-worlds/cloud-monastery.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/masked-worlds/coral-cathedral.jpg",
+      "fileName": "images/collection-view-wow/masked-worlds/coral-cathedral.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/masked-worlds/ember-archive.jpg",
+      "fileName": "images/collection-view-wow/masked-worlds/ember-archive.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/masked-worlds/glass-garden.jpg",
+      "fileName": "images/collection-view-wow/masked-worlds/glass-garden.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/masked-worlds/lumen-masked-world-overlay-fhd.png",
+      "fileName": "images/collection-view-wow/masked-worlds/lumen-masked-world-overlay-fhd.png",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/masked-worlds/lumen-masked-world-overlay-hd.png",
+      "fileName": "images/collection-view-wow/masked-worlds/lumen-masked-world-overlay-hd.png",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/masked-worlds/silver-forest.jpg",
+      "fileName": "images/collection-view-wow/masked-worlds/silver-forest.jpg",
+      "required": true
+    }
+  ]
+}

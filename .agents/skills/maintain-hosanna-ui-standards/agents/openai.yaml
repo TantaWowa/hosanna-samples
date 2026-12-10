@@ -1,0 +1,4 @@
+interface:
+  display_name: "Maintain Hosanna UI Standards"
+  short_description: "Propose and apply approved rule changes"
+  default_prompt: "Use $maintain-hosanna-ui-standards to classify this architecture feedback and prepare a human-approved standards change."

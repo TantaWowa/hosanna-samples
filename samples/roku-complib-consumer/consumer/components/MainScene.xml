@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<component name="MainScene" extends="Scene">
+    <script type="text/brightscript" uri="pkg:/components/MainScene.brs" />
+    <!-- code library consumption: plain channel imports the generated modules,
+         the lib_init, and (exactly once per scope) the shipped hs core runtime -->
+    <script type="text/brightscript" uri="pkg:/components/codelib/hs_bridge_core.brs" />
+    <script type="text/brightscript" uri="pkg:/components/codelib/source_0.brs" />
+    <script type="text/brightscript" uri="pkg:/components/codelib/HosannaCodeLib_lib_init.brs" />
+    <children>
+        <ComponentLibrary id="spikeLib" />
+        <ComponentLibrary id="rafLib" />
+        <ComponentLibrary id="HosannaVendorLib" />
+        <Label id="statusLabel" translation="[120, 120]" width="1680" wrap="true" text="loading spike libraries..." />
+    </children>
+</component>

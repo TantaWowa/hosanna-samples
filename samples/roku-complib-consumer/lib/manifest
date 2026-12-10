@@ -1,0 +1,7 @@
+title=HosannaSpikeLib
+major_version=1
+minor_version=0
+build_version=1
+rsg_version=1.2
+sg_component_libs_provided=spikeLib
+hidden=1

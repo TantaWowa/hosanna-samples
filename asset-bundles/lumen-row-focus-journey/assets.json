@@ -1,0 +1,154 @@
+{
+  "assets": [
+    {
+      "key": "content/lumen-wow-content.json",
+      "fileName": "content/lumen-wow-content.json",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/backdrops/aurora-coast.jpg",
+      "fileName": "images/collection-view-wow/backdrops/aurora-coast.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/backdrops/desert-observatory.jpg",
+      "fileName": "images/collection-view-wow/backdrops/desert-observatory.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/backdrops/forest-whispers.jpg",
+      "fileName": "images/collection-view-wow/backdrops/forest-whispers.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/backdrops/glacial-cave.jpg",
+      "fileName": "images/collection-view-wow/backdrops/glacial-cave.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/backdrops/ocean-luminescence.jpg",
+      "fileName": "images/collection-view-wow/backdrops/ocean-luminescence.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/backdrops/storm-canyon.jpg",
+      "fileName": "images/collection-view-wow/backdrops/storm-canyon.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/backdrops/urban-reflections.jpg",
+      "fileName": "images/collection-view-wow/backdrops/urban-reflections.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/backdrops/volcanic-night.jpg",
+      "fileName": "images/collection-view-wow/backdrops/volcanic-night.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/cards/landscape/aurora-coast.jpg",
+      "fileName": "images/collection-view-wow/cards/landscape/aurora-coast.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/cards/landscape/desert-observatory.jpg",
+      "fileName": "images/collection-view-wow/cards/landscape/desert-observatory.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/cards/landscape/forest-whispers.jpg",
+      "fileName": "images/collection-view-wow/cards/landscape/forest-whispers.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/cards/landscape/glacial-cave.jpg",
+      "fileName": "images/collection-view-wow/cards/landscape/glacial-cave.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/cards/landscape/ocean-luminescence.jpg",
+      "fileName": "images/collection-view-wow/cards/landscape/ocean-luminescence.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/cards/landscape/storm-canyon.jpg",
+      "fileName": "images/collection-view-wow/cards/landscape/storm-canyon.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/cards/landscape/urban-reflections.jpg",
+      "fileName": "images/collection-view-wow/cards/landscape/urban-reflections.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/cards/landscape/volcanic-night.jpg",
+      "fileName": "images/collection-view-wow/cards/landscape/volcanic-night.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/cards/portrait/desert-observatory.jpg",
+      "fileName": "images/collection-view-wow/cards/portrait/desert-observatory.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/cards/portrait/forest-whispers.jpg",
+      "fileName": "images/collection-view-wow/cards/portrait/forest-whispers.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/cards/portrait/glacial-cave.jpg",
+      "fileName": "images/collection-view-wow/cards/portrait/glacial-cave.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/cards/portrait/storm-canyon.jpg",
+      "fileName": "images/collection-view-wow/cards/portrait/storm-canyon.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/cards/portrait/urban-reflections.jpg",
+      "fileName": "images/collection-view-wow/cards/portrait/urban-reflections.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/cards/portrait/volcanic-night.jpg",
+      "fileName": "images/collection-view-wow/cards/portrait/volcanic-night.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/cards/wide/desert-observatory.jpg",
+      "fileName": "images/collection-view-wow/cards/wide/desert-observatory.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/cards/wide/forest-whispers.jpg",
+      "fileName": "images/collection-view-wow/cards/wide/forest-whispers.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/cards/wide/ocean-luminescence.jpg",
+      "fileName": "images/collection-view-wow/cards/wide/ocean-luminescence.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/cards/wide/storm-canyon.jpg",
+      "fileName": "images/collection-view-wow/cards/wide/storm-canyon.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/cards/wide/urban-reflections.jpg",
+      "fileName": "images/collection-view-wow/cards/wide/urban-reflections.jpg",
+      "required": true
+    },
+    {
+      "key": "images/masks/product-page-mask-fhd.png",
+      "fileName": "images/masks/product-page-mask-fhd.png",
+      "required": true
+    },
+    {
+      "key": "images/masks/product-page-mask-hd.png",
+      "fileName": "images/masks/product-page-mask-hd.png",
+      "required": true
+    }
+  ]
+}

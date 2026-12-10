@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "bundles": [
+    {
+      "bundleId": "lumen-ai-search",
+      "cacheBundleId": "lumen-wow",
+      "sourceDir": "lumen-wow",
+      "assetsFile": "lumen-ai-search/assets.json"
+    },
+    {
+      "bundleId": "lumen-atmospheric-rows",
+      "cacheBundleId": "lumen-wow",
+      "sourceDir": "lumen-wow",
+      "assetsFile": "lumen-atmospheric-rows/assets.json"
+    },
+    {
+      "bundleId": "lumen-collection-journey",
+      "cacheBundleId": "lumen-wow",
+      "sourceDir": "lumen-wow",
+      "assetsFile": "lumen-collection-journey/assets.json"
+    },
+    {
+      "bundleId": "lumen-collection-journey-hybrid-floating",
+      "cacheBundleId": "lumen-wow",
+      "sourceDir": "lumen-wow",
+      "assetsFile": "lumen-collection-journey-hybrid-floating/assets.json"
+    },
+    {
+      "bundleId": "lumen-language-showcase",
+      "cacheBundleId": "lumen-wow",
+      "sourceDir": "lumen-wow",
+      "assetsFile": "lumen-language-showcase/assets.json"
+    },
+    {
+      "bundleId": "lumen-masked-worlds",
+      "cacheBundleId": "lumen-wow",
+      "sourceDir": "lumen-wow",
+      "assetsFile": "lumen-masked-worlds/assets.json"
+    },
+    {
+      "bundleId": "lumen-motion-theatre",
+      "cacheBundleId": "lumen-wow",
+      "sourceDir": "lumen-wow",
+      "assetsFile": "lumen-motion-theatre/assets.json"
+    },
+    {
+      "bundleId": "lumen-row-focus-journey",
+      "cacheBundleId": "lumen-wow",
+      "sourceDir": "lumen-wow",
+      "assetsFile": "lumen-row-focus-journey/assets.json"
+    },
+    {
+      "bundleId": "lumen-season-picker",
+      "cacheBundleId": "lumen-wow",
+      "sourceDir": "lumen-wow",
+      "assetsFile": "lumen-season-picker/assets.json"
+    },
+    {
+      "bundleId": "lumen-season-story",
+      "cacheBundleId": "lumen-wow",
+      "sourceDir": "lumen-wow",
+      "assetsFile": "lumen-season-story/assets.json"
+    },
+    {
+      "bundleId": "lumen-sticky-sort-grid",
+      "cacheBundleId": "lumen-wow",
+      "sourceDir": "lumen-wow",
+      "assetsFile": "lumen-sticky-sort-grid/assets.json"
+    },
+    {
+      "bundleId": "lumen-text-to-speech-showcase",
+      "cacheBundleId": "lumen-wow",
+      "sourceDir": "lumen-wow",
+      "assetsFile": "lumen-text-to-speech-showcase/assets.json"
+    },
+    {
+      "bundleId": "ninety-match-centre",
+      "cacheBundleId": "lumen-wow",
+      "sourceDir": "ninety-match-centre",
+      "assetsFile": "ninety-match-centre/assets.json"
+    },
+    {
+      "bundleId": "roku-glass-rendering",
+      "sourceDir": "roku-glass-rendering",
+      "assets": [
+        "shapes/8b43721c5b7056cb7d2d7ee1.9.png"
+      ]
+    }
+  ]
+}

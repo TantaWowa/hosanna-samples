@@ -1,0 +1,94 @@
+{
+  "assets": [
+    {
+      "key": "content/lumen-wow-content.json",
+      "fileName": "content/lumen-wow-content.json",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/backdrops/ocean-luminescence.jpg",
+      "fileName": "images/collection-view-wow/backdrops/ocean-luminescence.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/cards/landscape/aurora-coast.jpg",
+      "fileName": "images/collection-view-wow/cards/landscape/aurora-coast.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/cards/landscape/desert-observatory.jpg",
+      "fileName": "images/collection-view-wow/cards/landscape/desert-observatory.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/cards/landscape/forest-whispers.jpg",
+      "fileName": "images/collection-view-wow/cards/landscape/forest-whispers.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/cards/landscape/glacial-cave.jpg",
+      "fileName": "images/collection-view-wow/cards/landscape/glacial-cave.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/cards/landscape/ocean-luminescence.jpg",
+      "fileName": "images/collection-view-wow/cards/landscape/ocean-luminescence.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/cards/landscape/storm-canyon.jpg",
+      "fileName": "images/collection-view-wow/cards/landscape/storm-canyon.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/cards/landscape/urban-reflections.jpg",
+      "fileName": "images/collection-view-wow/cards/landscape/urban-reflections.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/cards/landscape/volcanic-night.jpg",
+      "fileName": "images/collection-view-wow/cards/landscape/volcanic-night.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/masked-worlds/cloud-monastery.jpg",
+      "fileName": "images/collection-view-wow/masked-worlds/cloud-monastery.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/masked-worlds/coral-cathedral.jpg",
+      "fileName": "images/collection-view-wow/masked-worlds/coral-cathedral.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/masked-worlds/ember-archive.jpg",
+      "fileName": "images/collection-view-wow/masked-worlds/ember-archive.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/masked-worlds/glass-garden.jpg",
+      "fileName": "images/collection-view-wow/masked-worlds/glass-garden.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/masked-worlds/silver-forest.jpg",
+      "fileName": "images/collection-view-wow/masked-worlds/silver-forest.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/motion/sintel-dragonflight.jpg",
+      "fileName": "images/collection-view-wow/motion/sintel-dragonflight.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/motion/sintel-ember-city.jpg",
+      "fileName": "images/collection-view-wow/motion/sintel-ember-city.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/motion/sintel-whiteout.jpg",
+      "fileName": "images/collection-view-wow/motion/sintel-whiteout.jpg",
+      "required": true
+    }
+  ]
+}

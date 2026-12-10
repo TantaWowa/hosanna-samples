@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plan Hosanna UI Code"
+  short_description: "Plan rule-backed Hosanna application changes"
+  default_prompt: "Use $plan-hosanna-ui-code to produce a rule- and contract-backed implementation plan for this change."

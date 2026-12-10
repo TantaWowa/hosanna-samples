@@ -1,0 +1,15 @@
+{
+    "host": "${promptForHost}",
+    "password": "${promptForPassword}",
+    "sourceRoot": "src",
+    "files": [
+        "manifest",
+        "source/**/*.brs",
+        "components/**/*.brs",
+        "components/**/*.xml",
+        "assets/**/*",
+        "!**/*.map",
+        "!assets/videos/wow-samples/**",
+        "!assets/audio/rigs/sound-rig/background.mp3"
+    ]
+}

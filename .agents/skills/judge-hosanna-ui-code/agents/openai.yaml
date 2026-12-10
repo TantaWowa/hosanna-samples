@@ -1,0 +1,4 @@
+interface:
+  display_name: "Judge Hosanna UI Code"
+  short_description: "Review Hosanna diffs for architecture drift"
+  default_prompt: "Use $judge-hosanna-ui-code to independently review this diff for architecture drift."

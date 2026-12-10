@@ -1,0 +1,2294 @@
+{
+  "maskRounded": {
+    "cacheKey": "cq2k5d",
+    "uri": "tmp:/shape-benchmark/cq2k5d.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#FFFFFFFF",
+      "cornerRadius": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "sourceCornerRadius": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "strokeWidth": 0,
+      "shadows": []
+    },
+    "renderScale": 1,
+    "logicalWidth": 300,
+    "logicalHeight": 150,
+    "patchWidth": 81,
+    "patchHeight": 81,
+    "stretchX": [
+      40,
+      41
+    ],
+    "stretchY": [
+      40,
+      41
+    ],
+    "contentX": [
+      40,
+      41
+    ],
+    "contentY": [
+      40,
+      41
+    ],
+    "caps": {
+      "left": 40,
+      "top": 40,
+      "right": 40,
+      "bottom": 40
+    },
+    "outsets": {
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    },
+    "mask": {
+      "cacheKey": "cq2k5d-mask",
+      "uri": "tmp:/shape-benchmark/cq2k5d-mask.png",
+      "width": 300,
+      "height": 150,
+      "geometry": {
+        "radii": [
+          40,
+          40,
+          40,
+          40
+        ]
+      }
+    }
+  },
+  "wowCinematicMask": {
+    "cacheKey": "ferjfx",
+    "uri": "tmp:/shape-benchmark/ferjfx.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#FFFFFFFF",
+      "cornerRadius": [
+        44,
+        44,
+        44,
+        44
+      ],
+      "sourceCornerRadius": 44,
+      "strokeWidth": 0,
+      "shadows": []
+    },
+    "renderScale": 1,
+    "logicalWidth": 1680,
+    "logicalHeight": 945,
+    "patchWidth": 89,
+    "patchHeight": 89,
+    "stretchX": [
+      44,
+      45
+    ],
+    "stretchY": [
+      44,
+      45
+    ],
+    "contentX": [
+      44,
+      45
+    ],
+    "contentY": [
+      44,
+      45
+    ],
+    "caps": {
+      "left": 44,
+      "top": 44,
+      "right": 44,
+      "bottom": 44
+    },
+    "outsets": {
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    },
+    "mask": {
+      "cacheKey": "ferjfx-mask",
+      "uri": "tmp:/shape-benchmark/ferjfx-mask.png",
+      "width": 1680,
+      "height": 945,
+      "geometry": {
+        "radii": [
+          44,
+          44,
+          44,
+          44
+        ]
+      }
+    }
+  },
+  "wowMonumentMask": {
+    "cacheKey": "6e7zxm",
+    "uri": "tmp:/shape-benchmark/6e7zxm.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#FFFFFFFF",
+      "cornerRadius": [
+        34,
+        34,
+        34,
+        34
+      ],
+      "sourceCornerRadius": 34,
+      "strokeWidth": 0,
+      "shadows": []
+    },
+    "renderScale": 1,
+    "logicalWidth": 430,
+    "logicalHeight": 680,
+    "patchWidth": 69,
+    "patchHeight": 69,
+    "stretchX": [
+      34,
+      35
+    ],
+    "stretchY": [
+      34,
+      35
+    ],
+    "contentX": [
+      34,
+      35
+    ],
+    "contentY": [
+      34,
+      35
+    ],
+    "caps": {
+      "left": 34,
+      "top": 34,
+      "right": 34,
+      "bottom": 34
+    },
+    "outsets": {
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    },
+    "mask": {
+      "cacheKey": "6e7zxm-mask",
+      "uri": "tmp:/shape-benchmark/6e7zxm-mask.png",
+      "width": 430,
+      "height": 680,
+      "geometry": {
+        "radii": [
+          34,
+          34,
+          34,
+          34
+        ]
+      }
+    }
+  },
+  "wowMotionHeroMask": {
+    "cacheKey": "3r6zfv",
+    "uri": "tmp:/shape-benchmark/3r6zfv.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#FFFFFFFF",
+      "cornerRadius": [
+        48,
+        48,
+        48,
+        48
+      ],
+      "sourceCornerRadius": 48,
+      "strokeWidth": 0,
+      "shadows": []
+    },
+    "renderScale": 1,
+    "logicalWidth": 1728,
+    "logicalHeight": 972,
+    "patchWidth": 97,
+    "patchHeight": 97,
+    "stretchX": [
+      48,
+      49
+    ],
+    "stretchY": [
+      48,
+      49
+    ],
+    "contentX": [
+      48,
+      49
+    ],
+    "contentY": [
+      48,
+      49
+    ],
+    "caps": {
+      "left": 48,
+      "top": 48,
+      "right": 48,
+      "bottom": 48
+    },
+    "outsets": {
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    },
+    "mask": {
+      "cacheKey": "3r6zfv-mask",
+      "uri": "tmp:/shape-benchmark/3r6zfv-mask.png",
+      "width": 1728,
+      "height": 972,
+      "geometry": {
+        "radii": [
+          48,
+          48,
+          48,
+          48
+        ]
+      }
+    }
+  },
+  "wowMotionEditorialMask": {
+    "cacheKey": "k6hqy",
+    "uri": "tmp:/shape-benchmark/k6hqy.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#FFFFFFFF",
+      "cornerRadius": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "sourceCornerRadius": 36,
+      "strokeWidth": 0,
+      "shadows": []
+    },
+    "renderScale": 1,
+    "logicalWidth": 1120,
+    "logicalHeight": 570,
+    "patchWidth": 73,
+    "patchHeight": 73,
+    "stretchX": [
+      36,
+      37
+    ],
+    "stretchY": [
+      36,
+      37
+    ],
+    "contentX": [
+      36,
+      37
+    ],
+    "contentY": [
+      36,
+      37
+    ],
+    "caps": {
+      "left": 36,
+      "top": 36,
+      "right": 36,
+      "bottom": 36
+    },
+    "outsets": {
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    },
+    "mask": {
+      "cacheKey": "k6hqy-mask",
+      "uri": "tmp:/shape-benchmark/k6hqy-mask.png",
+      "width": 1120,
+      "height": 570,
+      "geometry": {
+        "radii": [
+          36,
+          36,
+          36,
+          36
+        ]
+      }
+    }
+  },
+  "wowMotionFeatureMask": {
+    "cacheKey": "c7r1r0",
+    "uri": "tmp:/shape-benchmark/c7r1r0.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#FFFFFFFF",
+      "cornerRadius": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "sourceCornerRadius": 32,
+      "strokeWidth": 0,
+      "shadows": []
+    },
+    "renderScale": 1,
+    "logicalWidth": 820,
+    "logicalHeight": 500,
+    "patchWidth": 65,
+    "patchHeight": 65,
+    "stretchX": [
+      32,
+      33
+    ],
+    "stretchY": [
+      32,
+      33
+    ],
+    "contentX": [
+      32,
+      33
+    ],
+    "contentY": [
+      32,
+      33
+    ],
+    "caps": {
+      "left": 32,
+      "top": 32,
+      "right": 32,
+      "bottom": 32
+    },
+    "outsets": {
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    },
+    "mask": {
+      "cacheKey": "c7r1r0-mask",
+      "uri": "tmp:/shape-benchmark/c7r1r0-mask.png",
+      "width": 820,
+      "height": 500,
+      "geometry": {
+        "radii": [
+          32,
+          32,
+          32,
+          32
+        ]
+      }
+    }
+  },
+  "wowMotionPortraitMask": {
+    "cacheKey": "k6hqy",
+    "uri": "tmp:/shape-benchmark/k6hqy.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#FFFFFFFF",
+      "cornerRadius": [
+        36,
+        36,
+        36,
+        36
+      ],
+      "sourceCornerRadius": 36,
+      "strokeWidth": 0,
+      "shadows": []
+    },
+    "renderScale": 1,
+    "logicalWidth": 560,
+    "logicalHeight": 720,
+    "patchWidth": 73,
+    "patchHeight": 73,
+    "stretchX": [
+      36,
+      37
+    ],
+    "stretchY": [
+      36,
+      37
+    ],
+    "contentX": [
+      36,
+      37
+    ],
+    "contentY": [
+      36,
+      37
+    ],
+    "caps": {
+      "left": 36,
+      "top": 36,
+      "right": 36,
+      "bottom": 36
+    },
+    "outsets": {
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    },
+    "mask": {
+      "cacheKey": "k6hqy-mask",
+      "uri": "tmp:/shape-benchmark/k6hqy-mask.png",
+      "width": 560,
+      "height": 720,
+      "geometry": {
+        "radii": [
+          36,
+          36,
+          36,
+          36
+        ]
+      }
+    }
+  },
+  "wowMotionPipMask": {
+    "cacheKey": "dx1xda",
+    "uri": "tmp:/shape-benchmark/dx1xda.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#FFFFFFFF",
+      "cornerRadius": [
+        24,
+        24,
+        24,
+        24
+      ],
+      "sourceCornerRadius": 24,
+      "strokeWidth": 0,
+      "shadows": []
+    },
+    "renderScale": 1,
+    "logicalWidth": 520,
+    "logicalHeight": 292,
+    "patchWidth": 49,
+    "patchHeight": 49,
+    "stretchX": [
+      24,
+      25
+    ],
+    "stretchY": [
+      24,
+      25
+    ],
+    "contentX": [
+      24,
+      25
+    ],
+    "contentY": [
+      24,
+      25
+    ],
+    "caps": {
+      "left": 24,
+      "top": 24,
+      "right": 24,
+      "bottom": 24
+    },
+    "outsets": {
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    },
+    "mask": {
+      "cacheKey": "dx1xda-mask",
+      "uri": "tmp:/shape-benchmark/dx1xda-mask.png",
+      "width": 520,
+      "height": 292,
+      "geometry": {
+        "radii": [
+          24,
+          24,
+          24,
+          24
+        ]
+      }
+    }
+  },
+  "wowMaskedWorldsMask": {
+    "cacheKey": "cvfcyo",
+    "uri": "tmp:/shape-benchmark/cvfcyo.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#FFFFFFFF",
+      "cornerRadius": [
+        52,
+        52,
+        156,
+        52
+      ],
+      "sourceCornerRadius": [
+        52,
+        52,
+        156,
+        52
+      ],
+      "strokeWidth": 0,
+      "shadows": []
+    },
+    "renderScale": 1,
+    "logicalWidth": 1560,
+    "logicalHeight": 720,
+    "patchWidth": 209,
+    "patchHeight": 209,
+    "stretchX": [
+      52,
+      53
+    ],
+    "stretchY": [
+      52,
+      53
+    ],
+    "contentX": [
+      52,
+      53
+    ],
+    "contentY": [
+      52,
+      53
+    ],
+    "caps": {
+      "left": 52,
+      "top": 52,
+      "right": 156,
+      "bottom": 156
+    },
+    "outsets": {
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    },
+    "mask": {
+      "cacheKey": "cvfcyo-mask",
+      "uri": "tmp:/shape-benchmark/cvfcyo-mask.png",
+      "width": 1560,
+      "height": 720,
+      "geometry": {
+        "radii": [
+          52,
+          52,
+          156,
+          52
+        ]
+      }
+    }
+  },
+  "wowMaskedWorldsHeroMask": {
+    "cacheKey": "fl0tee",
+    "uri": "tmp:/shape-benchmark/fl0tee.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#FFFFFFFF",
+      "cornerRadius": [
+        64,
+        64,
+        184,
+        64
+      ],
+      "sourceCornerRadius": [
+        64,
+        64,
+        184,
+        64
+      ],
+      "strokeWidth": 0,
+      "shadows": []
+    },
+    "renderScale": 1,
+    "logicalWidth": 1780,
+    "logicalHeight": 900,
+    "patchWidth": 249,
+    "patchHeight": 249,
+    "stretchX": [
+      64,
+      65
+    ],
+    "stretchY": [
+      64,
+      65
+    ],
+    "contentX": [
+      64,
+      65
+    ],
+    "contentY": [
+      64,
+      65
+    ],
+    "caps": {
+      "left": 64,
+      "top": 64,
+      "right": 184,
+      "bottom": 184
+    },
+    "outsets": {
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    },
+    "mask": {
+      "cacheKey": "fl0tee-mask",
+      "uri": "tmp:/shape-benchmark/fl0tee-mask.png",
+      "width": 1780,
+      "height": 900,
+      "geometry": {
+        "radii": [
+          64,
+          64,
+          184,
+          64
+        ]
+      }
+    }
+  },
+  "wowMaskedWorldsFrame": {
+    "cacheKey": "4nrlhy",
+    "uri": "tmp:/shape-benchmark/4nrlhy.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#00000000",
+      "cornerRadius": [
+        52,
+        52,
+        156,
+        52
+      ],
+      "sourceCornerRadius": [
+        52,
+        52,
+        156,
+        52
+      ],
+      "strokeColor": "#FFFFFF52",
+      "strokeWidth": 3,
+      "shadows": [
+        {
+          "inset": false,
+          "x": 0,
+          "y": 26,
+          "blur": 54,
+          "spread": 0,
+          "color": "#000000A8"
+        },
+        {
+          "inset": false,
+          "x": 0,
+          "y": 0,
+          "blur": 22,
+          "spread": 0,
+          "color": "#8CEBFF24"
+        }
+      ]
+    },
+    "renderScale": 1,
+    "logicalWidth": 1560,
+    "logicalHeight": 720,
+    "patchWidth": 323,
+    "patchHeight": 323,
+    "stretchX": [
+      109,
+      110
+    ],
+    "stretchY": [
+      83,
+      84
+    ],
+    "contentX": [
+      109,
+      110
+    ],
+    "contentY": [
+      83,
+      84
+    ],
+    "caps": {
+      "left": 109,
+      "top": 83,
+      "right": 213,
+      "bottom": 239
+    },
+    "outsets": {
+      "left": 54,
+      "top": 28,
+      "right": 54,
+      "bottom": 80
+    }
+  },
+  "wowMaskedWorldsHeroFrame": {
+    "cacheKey": "2wpkf0",
+    "uri": "tmp:/shape-benchmark/2wpkf0.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#00000000",
+      "cornerRadius": [
+        64,
+        64,
+        184,
+        64
+      ],
+      "sourceCornerRadius": [
+        64,
+        64,
+        184,
+        64
+      ],
+      "strokeColor": "#FFFFFF52",
+      "strokeWidth": 3,
+      "shadows": [
+        {
+          "inset": false,
+          "x": 0,
+          "y": 30,
+          "blur": 62,
+          "spread": 0,
+          "color": "#000000B8"
+        },
+        {
+          "inset": false,
+          "x": 0,
+          "y": 0,
+          "blur": 26,
+          "spread": 0,
+          "color": "#8CEBFF2E"
+        }
+      ]
+    },
+    "renderScale": 1,
+    "logicalWidth": 1780,
+    "logicalHeight": 900,
+    "patchWidth": 379,
+    "patchHeight": 379,
+    "stretchX": [
+      129,
+      130
+    ],
+    "stretchY": [
+      99,
+      100
+    ],
+    "contentX": [
+      129,
+      130
+    ],
+    "contentY": [
+      99,
+      100
+    ],
+    "caps": {
+      "left": 129,
+      "top": 99,
+      "right": 249,
+      "bottom": 279
+    },
+    "outsets": {
+      "left": 62,
+      "top": 32,
+      "right": 62,
+      "bottom": 92
+    }
+  },
+  "wowMaskedWorldsAction": {
+    "cacheKey": "7v0rki",
+    "uri": "tmp:/shape-benchmark/7v0rki.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#F4F7FAEB",
+      "cornerRadius": [
+        29,
+        29,
+        29,
+        29
+      ],
+      "sourceCornerRadius": "pill",
+      "strokeColor": "#FFFFFFFF",
+      "strokeWidth": 1,
+      "shadows": []
+    },
+    "renderScale": 1,
+    "logicalWidth": 264,
+    "logicalHeight": 58,
+    "patchWidth": 61,
+    "patchHeight": 61,
+    "stretchX": [
+      30,
+      31
+    ],
+    "stretchY": [
+      30,
+      31
+    ],
+    "contentX": [
+      30,
+      31
+    ],
+    "contentY": [
+      30,
+      31
+    ],
+    "caps": {
+      "left": 30,
+      "top": 30,
+      "right": 30,
+      "bottom": 30
+    },
+    "outsets": {
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    }
+  },
+  "wowMotionPreviewFrame": {
+    "cacheKey": "fviqrt",
+    "uri": "tmp:/shape-benchmark/fviqrt.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#07101BF2",
+      "cornerRadius": [
+        50,
+        50,
+        50,
+        50
+      ],
+      "sourceCornerRadius": 50,
+      "strokeColor": "#FFFFFF52",
+      "strokeWidth": 3,
+      "shadows": [
+        {
+          "inset": false,
+          "x": 0,
+          "y": 28,
+          "blur": 52,
+          "spread": 0,
+          "color": "#000000B8"
+        },
+        {
+          "inset": false,
+          "x": 0,
+          "y": 0,
+          "blur": 24,
+          "spread": 0,
+          "color": "#4DE6E830"
+        }
+      ]
+    },
+    "renderScale": 1,
+    "logicalWidth": 1316,
+    "logicalHeight": 756,
+    "patchWidth": 211,
+    "patchHeight": 211,
+    "stretchX": [
+      105,
+      106
+    ],
+    "stretchY": [
+      77,
+      78
+    ],
+    "contentX": [
+      105,
+      106
+    ],
+    "contentY": [
+      77,
+      78
+    ],
+    "caps": {
+      "left": 105,
+      "top": 77,
+      "right": 105,
+      "bottom": 133
+    },
+    "outsets": {
+      "left": 52,
+      "top": 24,
+      "right": 52,
+      "bottom": 80
+    }
+  },
+  "maskCircle": {
+    "cacheKey": "8jsogz",
+    "uri": "tmp:/shape-benchmark/8jsogz.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#FFFFFFFF",
+      "cornerRadius": [
+        75,
+        75,
+        75,
+        75
+      ],
+      "sourceCornerRadius": "pill",
+      "strokeWidth": 0,
+      "shadows": []
+    },
+    "renderScale": 1,
+    "logicalWidth": 150,
+    "logicalHeight": 150,
+    "patchWidth": 151,
+    "patchHeight": 151,
+    "stretchX": [
+      75,
+      76
+    ],
+    "stretchY": [
+      75,
+      76
+    ],
+    "contentX": [
+      75,
+      76
+    ],
+    "contentY": [
+      75,
+      76
+    ],
+    "caps": {
+      "left": 75,
+      "top": 75,
+      "right": 75,
+      "bottom": 75
+    },
+    "outsets": {
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    },
+    "mask": {
+      "cacheKey": "8jsogz-mask",
+      "uri": "tmp:/shape-benchmark/8jsogz-mask.png",
+      "width": 150,
+      "height": 150,
+      "geometry": {
+        "radii": [
+          75,
+          75,
+          75,
+          75
+        ]
+      }
+    }
+  },
+  "maskPill": {
+    "cacheKey": "4otj9a",
+    "uri": "tmp:/shape-benchmark/4otj9a.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#FFFFFFFF",
+      "cornerRadius": [
+        60,
+        60,
+        60,
+        60
+      ],
+      "sourceCornerRadius": "pill",
+      "strokeWidth": 0,
+      "shadows": []
+    },
+    "renderScale": 1,
+    "logicalWidth": 500,
+    "logicalHeight": 120,
+    "patchWidth": 121,
+    "patchHeight": 121,
+    "stretchX": [
+      60,
+      61
+    ],
+    "stretchY": [
+      60,
+      61
+    ],
+    "contentX": [
+      60,
+      61
+    ],
+    "contentY": [
+      60,
+      61
+    ],
+    "caps": {
+      "left": 60,
+      "top": 60,
+      "right": 60,
+      "bottom": 60
+    },
+    "outsets": {
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    },
+    "mask": {
+      "cacheKey": "4otj9a-mask",
+      "uri": "tmp:/shape-benchmark/4otj9a-mask.png",
+      "width": 500,
+      "height": 120,
+      "geometry": {
+        "radii": [
+          60,
+          60,
+          60,
+          60
+        ]
+      }
+    }
+  },
+  "glassCard": {
+    "cacheKey": "1fbgs9",
+    "uri": "tmp:/shape-benchmark/1fbgs9.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#EAF3FAE8",
+      "cornerRadius": [
+        54,
+        54,
+        96,
+        96
+      ],
+      "sourceCornerRadius": [
+        54,
+        54,
+        96,
+        96
+      ],
+      "strokeColor": "#FFFFFFCC",
+      "strokeWidth": 4,
+      "shadows": [
+        {
+          "inset": false,
+          "x": 0,
+          "y": 16,
+          "blur": 28,
+          "spread": 0,
+          "color": "#2D68A633"
+        },
+        {
+          "inset": true,
+          "x": 0,
+          "y": 1,
+          "blur": 8,
+          "spread": 0,
+          "color": "#FFFFFF99"
+        }
+      ]
+    },
+    "renderScale": 1,
+    "logicalWidth": 580,
+    "logicalHeight": 230,
+    "patchWidth": 257,
+    "patchHeight": 215,
+    "stretchX": [
+      128,
+      129
+    ],
+    "stretchY": [
+      70,
+      71
+    ],
+    "contentX": [
+      128,
+      129
+    ],
+    "contentY": [
+      70,
+      71
+    ],
+    "caps": {
+      "left": 128,
+      "top": 70,
+      "right": 128,
+      "bottom": 144
+    },
+    "outsets": {
+      "left": 28,
+      "top": 12,
+      "right": 28,
+      "bottom": 44
+    }
+  },
+  "primaryButton": {
+    "cacheKey": "dwsg29",
+    "uri": "tmp:/shape-benchmark/dwsg29.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#0B55B6",
+      "cornerRadius": [
+        26,
+        26,
+        26,
+        26
+      ],
+      "sourceCornerRadius": 26,
+      "strokeColor": "#76A8EB",
+      "strokeWidth": 3,
+      "shadows": [
+        {
+          "inset": false,
+          "x": 0,
+          "y": 10,
+          "blur": 14,
+          "spread": 0,
+          "color": "#0B55B644"
+        }
+      ]
+    },
+    "renderScale": 1,
+    "logicalWidth": 188,
+    "logicalHeight": 72,
+    "patchWidth": 87,
+    "patchHeight": 87,
+    "stretchX": [
+      43,
+      44
+    ],
+    "stretchY": [
+      33,
+      34
+    ],
+    "contentX": [
+      43,
+      44
+    ],
+    "contentY": [
+      33,
+      34
+    ],
+    "caps": {
+      "left": 43,
+      "top": 33,
+      "right": 43,
+      "bottom": 53
+    },
+    "outsets": {
+      "left": 14,
+      "top": 4,
+      "right": 14,
+      "bottom": 24
+    }
+  },
+  "panelHeader": {
+    "cacheKey": "f8bai",
+    "uri": "tmp:/shape-benchmark/f8bai.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#E8F2F6F2",
+      "cornerRadius": [
+        12,
+        12,
+        30,
+        30
+      ],
+      "sourceCornerRadius": [
+        12,
+        12,
+        30,
+        30
+      ],
+      "strokeColor": "#98BEE9",
+      "strokeWidth": 2,
+      "shadows": [
+        {
+          "inset": false,
+          "x": 0,
+          "y": 8,
+          "blur": 18,
+          "spread": 0,
+          "color": "#35718B22"
+        }
+      ]
+    },
+    "renderScale": 1,
+    "logicalWidth": 580,
+    "logicalHeight": 230,
+    "patchWidth": 101,
+    "patchHeight": 83,
+    "stretchX": [
+      50,
+      51
+    ],
+    "stretchY": [
+      24,
+      25
+    ],
+    "contentX": [
+      50,
+      51
+    ],
+    "contentY": [
+      24,
+      25
+    ],
+    "caps": {
+      "left": 50,
+      "top": 24,
+      "right": 50,
+      "bottom": 58
+    },
+    "outsets": {
+      "left": 18,
+      "top": 10,
+      "right": 18,
+      "bottom": 26
+    }
+  },
+  "greenTab": {
+    "cacheKey": "8s8w2u",
+    "uri": "tmp:/shape-benchmark/8s8w2u.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#5BD64C",
+      "cornerRadius": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "sourceCornerRadius": 6,
+      "strokeColor": "#42B638",
+      "strokeWidth": 2,
+      "shadows": []
+    },
+    "renderScale": 1,
+    "logicalWidth": 150,
+    "logicalHeight": 72,
+    "patchWidth": 17,
+    "patchHeight": 17,
+    "stretchX": [
+      8,
+      9
+    ],
+    "stretchY": [
+      8,
+      9
+    ],
+    "contentX": [
+      8,
+      9
+    ],
+    "contentY": [
+      8,
+      9
+    ],
+    "caps": {
+      "left": 8,
+      "top": 8,
+      "right": 8,
+      "bottom": 8
+    },
+    "outsets": {
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    }
+  },
+  "whiteTab": {
+    "cacheKey": "fwzg0b",
+    "uri": "tmp:/shape-benchmark/fwzg0b.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#FFFFFF",
+      "cornerRadius": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "sourceCornerRadius": 6,
+      "strokeWidth": 0,
+      "shadows": []
+    },
+    "renderScale": 1,
+    "logicalWidth": 190,
+    "logicalHeight": 72,
+    "patchWidth": 13,
+    "patchHeight": 13,
+    "stretchX": [
+      6,
+      7
+    ],
+    "stretchY": [
+      6,
+      7
+    ],
+    "contentX": [
+      6,
+      7
+    ],
+    "contentY": [
+      6,
+      7
+    ],
+    "caps": {
+      "left": 6,
+      "top": 6,
+      "right": 6,
+      "bottom": 6
+    },
+    "outsets": {
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    }
+  },
+  "chip": {
+    "cacheKey": "ej8u1b",
+    "uri": "tmp:/shape-benchmark/ej8u1b.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#FFFFFF",
+      "cornerRadius": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "sourceCornerRadius": "pill",
+      "strokeColor": "#DDE8F7",
+      "strokeWidth": 2,
+      "shadows": [
+        {
+          "inset": false,
+          "x": 0,
+          "y": 6,
+          "blur": 10,
+          "spread": 0,
+          "color": "#0B244A25"
+        }
+      ]
+    },
+    "renderScale": 1,
+    "logicalWidth": 178,
+    "logicalHeight": 64,
+    "patchWidth": 89,
+    "patchHeight": 89,
+    "stretchX": [
+      44,
+      45
+    ],
+    "stretchY": [
+      38,
+      39
+    ],
+    "contentX": [
+      44,
+      45
+    ],
+    "contentY": [
+      38,
+      39
+    ],
+    "caps": {
+      "left": 44,
+      "top": 38,
+      "right": 44,
+      "bottom": 50
+    },
+    "outsets": {
+      "left": 10,
+      "top": 4,
+      "right": 10,
+      "bottom": 16
+    }
+  },
+  "chipSelected": {
+    "cacheKey": "4wdvel",
+    "uri": "tmp:/shape-benchmark/4wdvel.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#0B55B6",
+      "cornerRadius": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceCornerRadius": 0,
+      "strokeColor": "#76A8EB",
+      "strokeWidth": 0,
+      "shadows": []
+    },
+    "renderScale": 1,
+    "logicalWidth": 0,
+    "logicalHeight": 0,
+    "patchWidth": 3,
+    "patchHeight": 3,
+    "stretchX": [
+      1,
+      2
+    ],
+    "stretchY": [
+      1,
+      2
+    ],
+    "contentX": [
+      1,
+      2
+    ],
+    "contentY": [
+      1,
+      2
+    ],
+    "caps": {
+      "left": 1,
+      "top": 1,
+      "right": 1,
+      "bottom": 1
+    },
+    "outsets": {
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    }
+  },
+  "asymmetricBadge": {
+    "cacheKey": "d73w9x",
+    "uri": "tmp:/shape-benchmark/d73w9x.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#FFDBA7",
+      "cornerRadius": [
+        8,
+        32,
+        8,
+        32
+      ],
+      "sourceCornerRadius": [
+        8,
+        32,
+        8,
+        32
+      ],
+      "strokeColor": "#FF9800",
+      "strokeWidth": 3,
+      "shadows": []
+    },
+    "renderScale": 1,
+    "logicalWidth": 144,
+    "logicalHeight": 64,
+    "patchWidth": 71,
+    "patchHeight": 71,
+    "stretchX": [
+      35,
+      36
+    ],
+    "stretchY": [
+      35,
+      36
+    ],
+    "contentX": [
+      35,
+      36
+    ],
+    "contentY": [
+      35,
+      36
+    ],
+    "caps": {
+      "left": 35,
+      "top": 35,
+      "right": 35,
+      "bottom": 35
+    },
+    "outsets": {
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    }
+  },
+  "cardBackground": {
+    "cacheKey": "dvvp98",
+    "uri": "tmp:/shape-benchmark/dvvp98.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#F8FBFFE8",
+      "cornerRadius": [
+        36,
+        36,
+        64,
+        24
+      ],
+      "sourceCornerRadius": [
+        36,
+        36,
+        64,
+        24
+      ],
+      "strokeColor": "#A7C7F0",
+      "strokeWidth": 2,
+      "shadows": [
+        {
+          "inset": false,
+          "x": 0,
+          "y": 8,
+          "blur": 16,
+          "spread": 0,
+          "color": "#2D68A62E"
+        }
+      ]
+    },
+    "renderScale": 1,
+    "logicalWidth": 400,
+    "logicalHeight": 144,
+    "patchWidth": 137,
+    "patchHeight": 137,
+    "stretchX": [
+      54,
+      55
+    ],
+    "stretchY": [
+      46,
+      47
+    ],
+    "contentX": [
+      54,
+      55
+    ],
+    "contentY": [
+      46,
+      47
+    ],
+    "caps": {
+      "left": 54,
+      "top": 46,
+      "right": 82,
+      "bottom": 90
+    },
+    "outsets": {
+      "left": 16,
+      "top": 8,
+      "right": 16,
+      "bottom": 24
+    }
+  },
+  "cardBackgroundFocused": {
+    "cacheKey": "di8m4y",
+    "uri": "tmp:/shape-benchmark/di8m4y.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#00000000",
+      "cornerRadius": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sourceCornerRadius": 0,
+      "strokeColor": "#0B55B6",
+      "strokeWidth": 4,
+      "shadows": []
+    },
+    "renderScale": 1,
+    "logicalWidth": 0,
+    "logicalHeight": 0,
+    "patchWidth": 9,
+    "patchHeight": 9,
+    "stretchX": [
+      4,
+      5
+    ],
+    "stretchY": [
+      4,
+      5
+    ],
+    "contentX": [
+      4,
+      5
+    ],
+    "contentY": [
+      4,
+      5
+    ],
+    "caps": {
+      "left": 4,
+      "top": 4,
+      "right": 4,
+      "bottom": 4
+    },
+    "outsets": {
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    }
+  },
+  "cardSwatch": {
+    "cacheKey": "8rnshl",
+    "uri": "tmp:/shape-benchmark/8rnshl.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#0B55B6",
+      "cornerRadius": [
+        12,
+        32,
+        12,
+        32
+      ],
+      "sourceCornerRadius": [
+        12,
+        32,
+        12,
+        32
+      ],
+      "strokeColor": "#76A8EB",
+      "strokeWidth": 3,
+      "shadows": []
+    },
+    "renderScale": 1,
+    "logicalWidth": 82,
+    "logicalHeight": 82,
+    "patchWidth": 71,
+    "patchHeight": 71,
+    "stretchX": [
+      35,
+      36
+    ],
+    "stretchY": [
+      35,
+      36
+    ],
+    "contentX": [
+      35,
+      36
+    ],
+    "contentY": [
+      35,
+      36
+    ],
+    "caps": {
+      "left": 35,
+      "top": 35,
+      "right": 35,
+      "bottom": 35
+    },
+    "outsets": {
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    }
+  },
+  "ninetyGlassBar": {
+    "cacheKey": "53pnou",
+    "uri": "tmp:/shape-benchmark/53pnou.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#040C14E8",
+      "cornerRadius": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "sourceCornerRadius": 8,
+      "strokeColor": "#AAB6C24A",
+      "strokeWidth": 1,
+      "shadows": [
+        {
+          "inset": false,
+          "x": 0,
+          "y": 12,
+          "blur": 26,
+          "spread": 0,
+          "color": "#0000007A"
+        }
+      ]
+    },
+    "renderScale": 1,
+    "logicalWidth": 760,
+    "logicalHeight": 76,
+    "patchWidth": 71,
+    "patchHeight": 71,
+    "stretchX": [
+      35,
+      36
+    ],
+    "stretchY": [
+      23,
+      24
+    ],
+    "contentX": [
+      35,
+      36
+    ],
+    "contentY": [
+      23,
+      24
+    ],
+    "caps": {
+      "left": 35,
+      "top": 23,
+      "right": 35,
+      "bottom": 47
+    },
+    "outsets": {
+      "left": 26,
+      "top": 14,
+      "right": 26,
+      "bottom": 38
+    }
+  },
+  "ninetyTimelinePanel": {
+    "cacheKey": "f505kk",
+    "uri": "tmp:/shape-benchmark/f505kk.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#020B13ED",
+      "cornerRadius": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "sourceCornerRadius": 10,
+      "strokeColor": "#AAB6C238",
+      "strokeWidth": 1,
+      "shadows": [
+        {
+          "inset": false,
+          "x": 0,
+          "y": 14,
+          "blur": 32,
+          "spread": 0,
+          "color": "#00000099"
+        }
+      ]
+    },
+    "renderScale": 1,
+    "logicalWidth": 1824,
+    "logicalHeight": 236,
+    "patchWidth": 87,
+    "patchHeight": 87,
+    "stretchX": [
+      43,
+      44
+    ],
+    "stretchY": [
+      29,
+      30
+    ],
+    "contentX": [
+      43,
+      44
+    ],
+    "contentY": [
+      29,
+      30
+    ],
+    "caps": {
+      "left": 43,
+      "top": 29,
+      "right": 43,
+      "bottom": 57
+    },
+    "outsets": {
+      "left": 32,
+      "top": 18,
+      "right": 32,
+      "bottom": 46
+    }
+  },
+  "ninetyControlActive": {
+    "cacheKey": "2qa5k",
+    "uri": "tmp:/shape-benchmark/2qa5k.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#08232BE8",
+      "cornerRadius": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "sourceCornerRadius": 8,
+      "strokeColor": "#4DE6E8",
+      "strokeWidth": 2,
+      "shadows": []
+    },
+    "renderScale": 1,
+    "logicalWidth": 196,
+    "logicalHeight": 48,
+    "patchWidth": 21,
+    "patchHeight": 21,
+    "stretchX": [
+      10,
+      11
+    ],
+    "stretchY": [
+      10,
+      11
+    ],
+    "contentX": [
+      10,
+      11
+    ],
+    "contentY": [
+      10,
+      11
+    ],
+    "caps": {
+      "left": 10,
+      "top": 10,
+      "right": 10,
+      "bottom": 10
+    },
+    "outsets": {
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    }
+  },
+  "ninetyControlIdle": {
+    "cacheKey": "72wfxv",
+    "uri": "tmp:/shape-benchmark/72wfxv.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#0A121AE0",
+      "cornerRadius": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "sourceCornerRadius": 8,
+      "strokeColor": "#FFFFFF24",
+      "strokeWidth": 1,
+      "shadows": []
+    },
+    "renderScale": 1,
+    "logicalWidth": 196,
+    "logicalHeight": 48,
+    "patchWidth": 19,
+    "patchHeight": 19,
+    "stretchX": [
+      9,
+      10
+    ],
+    "stretchY": [
+      9,
+      10
+    ],
+    "contentX": [
+      9,
+      10
+    ],
+    "contentY": [
+      9,
+      10
+    ],
+    "caps": {
+      "left": 9,
+      "top": 9,
+      "right": 9,
+      "bottom": 9
+    },
+    "outsets": {
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    }
+  },
+  "ninetyPlayerNorth": {
+    "cacheKey": "9eo8ka",
+    "uri": "tmp:/shape-benchmark/9eo8ka.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#061821F2",
+      "cornerRadius": [
+        22,
+        22,
+        22,
+        22
+      ],
+      "sourceCornerRadius": "pill",
+      "strokeColor": "#4DE6E8",
+      "strokeWidth": 2,
+      "shadows": [
+        {
+          "inset": false,
+          "x": 0,
+          "y": 0,
+          "blur": 10,
+          "spread": 0,
+          "color": "#4DE6E83D"
+        }
+      ]
+    },
+    "renderScale": 1,
+    "logicalWidth": 44,
+    "logicalHeight": 44,
+    "patchWidth": 69,
+    "patchHeight": 69,
+    "stretchX": [
+      34,
+      35
+    ],
+    "stretchY": [
+      34,
+      35
+    ],
+    "contentX": [
+      34,
+      35
+    ],
+    "contentY": [
+      34,
+      35
+    ],
+    "caps": {
+      "left": 34,
+      "top": 34,
+      "right": 34,
+      "bottom": 34
+    },
+    "outsets": {
+      "left": 10,
+      "top": 10,
+      "right": 10,
+      "bottom": 10
+    }
+  },
+  "ninetyPlayerPort": {
+    "cacheKey": "e06mjg",
+    "uri": "tmp:/shape-benchmark/e06mjg.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#8A2530F2",
+      "cornerRadius": [
+        22,
+        22,
+        22,
+        22
+      ],
+      "sourceCornerRadius": "pill",
+      "strokeColor": "#4DE6E8",
+      "strokeWidth": 2,
+      "shadows": [
+        {
+          "inset": false,
+          "x": 0,
+          "y": 0,
+          "blur": 10,
+          "spread": 0,
+          "color": "#F052523D"
+        }
+      ]
+    },
+    "renderScale": 1,
+    "logicalWidth": 44,
+    "logicalHeight": 44,
+    "patchWidth": 69,
+    "patchHeight": 69,
+    "stretchX": [
+      34,
+      35
+    ],
+    "stretchY": [
+      34,
+      35
+    ],
+    "contentX": [
+      34,
+      35
+    ],
+    "contentY": [
+      34,
+      35
+    ],
+    "caps": {
+      "left": 34,
+      "top": 34,
+      "right": 34,
+      "bottom": 34
+    },
+    "outsets": {
+      "left": 10,
+      "top": 10,
+      "right": 10,
+      "bottom": 10
+    }
+  },
+  "ninetyPitchCircle": {
+    "cacheKey": "8wwt3p",
+    "uri": "tmp:/shape-benchmark/8wwt3p.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#00000000",
+      "cornerRadius": [
+        41,
+        41,
+        41,
+        41
+      ],
+      "sourceCornerRadius": "pill",
+      "strokeColor": "#AAB6C252",
+      "strokeWidth": 2,
+      "shadows": []
+    },
+    "renderScale": 1,
+    "logicalWidth": 82,
+    "logicalHeight": 82,
+    "patchWidth": 87,
+    "patchHeight": 87,
+    "stretchX": [
+      43,
+      44
+    ],
+    "stretchY": [
+      43,
+      44
+    ],
+    "contentX": [
+      43,
+      44
+    ],
+    "contentY": [
+      43,
+      44
+    ],
+    "caps": {
+      "left": 43,
+      "top": 43,
+      "right": 43,
+      "bottom": 43
+    },
+    "outsets": {
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    }
+  },
+  "ninetyEventCallout": {
+    "cacheKey": "75sb67",
+    "uri": "tmp:/shape-benchmark/75sb67.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#041019F5",
+      "cornerRadius": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "sourceCornerRadius": 10,
+      "strokeColor": "#4DE6E8",
+      "strokeWidth": 2,
+      "shadows": [
+        {
+          "inset": false,
+          "x": 0,
+          "y": 10,
+          "blur": 22,
+          "spread": 0,
+          "color": "#00000099"
+        }
+      ]
+    },
+    "renderScale": 1,
+    "logicalWidth": 300,
+    "logicalHeight": 62,
+    "patchWidth": 69,
+    "patchHeight": 69,
+    "stretchX": [
+      34,
+      35
+    ],
+    "stretchY": [
+      24,
+      25
+    ],
+    "contentX": [
+      34,
+      35
+    ],
+    "contentY": [
+      24,
+      25
+    ],
+    "caps": {
+      "left": 34,
+      "top": 24,
+      "right": 34,
+      "bottom": 44
+    },
+    "outsets": {
+      "left": 22,
+      "top": 12,
+      "right": 22,
+      "bottom": 32
+    }
+  },
+  "ninetyGoalMarker": {
+    "cacheKey": "ei4hji",
+    "uri": "tmp:/shape-benchmark/ei4hji.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#08242C",
+      "cornerRadius": [
+        13,
+        13,
+        13,
+        13
+      ],
+      "sourceCornerRadius": "pill",
+      "strokeColor": "#4DE6E8",
+      "strokeWidth": 2,
+      "shadows": []
+    },
+    "renderScale": 1,
+    "logicalWidth": 26,
+    "logicalHeight": 26,
+    "patchWidth": 31,
+    "patchHeight": 31,
+    "stretchX": [
+      15,
+      16
+    ],
+    "stretchY": [
+      15,
+      16
+    ],
+    "contentX": [
+      15,
+      16
+    ],
+    "contentY": [
+      15,
+      16
+    ],
+    "caps": {
+      "left": 15,
+      "top": 15,
+      "right": 15,
+      "bottom": 15
+    },
+    "outsets": {
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    }
+  },
+  "ninetySubMarker": {
+    "cacheKey": "4dmre4",
+    "uri": "tmp:/shape-benchmark/4dmre4.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#0B1820",
+      "cornerRadius": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "sourceCornerRadius": 5,
+      "strokeColor": "#AAB6C2",
+      "strokeWidth": 1,
+      "shadows": []
+    },
+    "renderScale": 1,
+    "logicalWidth": 26,
+    "logicalHeight": 26,
+    "patchWidth": 13,
+    "patchHeight": 13,
+    "stretchX": [
+      6,
+      7
+    ],
+    "stretchY": [
+      6,
+      7
+    ],
+    "contentX": [
+      6,
+      7
+    ],
+    "contentY": [
+      6,
+      7
+    ],
+    "caps": {
+      "left": 6,
+      "top": 6,
+      "right": 6,
+      "bottom": 6
+    },
+    "outsets": {
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    }
+  },
+  "ninetyYellowMarker": {
+    "cacheKey": "bre31g",
+    "uri": "tmp:/shape-benchmark/bre31g.9.png",
+    "spec": {
+      "kind": "roundRect",
+      "fillColor": "#FFB24A",
+      "cornerRadius": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "sourceCornerRadius": 3,
+      "strokeColor": "#FFD28C",
+      "strokeWidth": 1,
+      "shadows": []
+    },
+    "renderScale": 1,
+    "logicalWidth": 18,
+    "logicalHeight": 26,
+    "patchWidth": 9,
+    "patchHeight": 9,
+    "stretchX": [
+      4,
+      5
+    ],
+    "stretchY": [
+      4,
+      5
+    ],
+    "contentX": [
+      4,
+      5
+    ],
+    "contentY": [
+      4,
+      5
+    ],
+    "caps": {
+      "left": 4,
+      "top": 4,
+      "right": 4,
+      "bottom": 4
+    },
+    "outsets": {
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    }
+  }
+}

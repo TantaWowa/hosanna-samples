@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<component name="MainScene" extends="Scene">
+  <script type="text/brightscript" uri="pkg:/components/MainScene.brs" />
+  <children>
+    <Label id="title" text="Standalone Roku shape raster lab" translation="[70,45]" width="1500" height="60" />
+    <Label id="timing" translation="[70,105]" width="1500" height="45" />
+  </children>
+</component>
+

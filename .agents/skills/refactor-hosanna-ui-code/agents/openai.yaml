@@ -1,0 +1,4 @@
+interface:
+  display_name: "Refactor Hosanna UI Code"
+  short_description: "Run one bounded behavior-preserving refactor"
+  default_prompt: "Use $refactor-hosanna-ui-code to execute this explicitly approved Hosanna refactor without expanding its scope."

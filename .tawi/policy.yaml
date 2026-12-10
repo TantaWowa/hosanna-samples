@@ -1,0 +1,73 @@
+# This policy registers the candidate-local staged Hosanna workflow for
+# Samples. Hosanna UI's versioned hosanna-development plugin owns the promoted
+# SCOPE/R/role contracts; the complete checked-in catalog remains authoritative
+# inside each Samples candidate.
+#
+# Tawi pins and injects each top-level SKILL.md. Referenced rule packs remain
+# candidate-worktree resources rather than recursively sealed policy inputs, so
+# roles must load the complete standards closure from the candidate.
+# maintain-hosanna-ui-standards is deliberately not registered: proposal/apply
+# governance must never become ordinary planning, repair, or verification edit
+# authority.
+skills:
+  hosanna-ui-standards:
+    path: ../.agents/skills/hosanna-ui-standards/SKILL.md
+    version: "1.2.0"
+    digest: c734b3e174aa6235252dce075eac11ce221325b26ccc377c20ecf257f27b4d96
+    phases:
+      - planning
+      - replanning
+      - implementation
+      - repair
+      - verification
+    capabilities: []
+  plan-hosanna-ui-code:
+    path: ../.agents/skills/plan-hosanna-ui-code/SKILL.md
+    version: "2.0.0"
+    digest: c4a7779636d973d902ed33616667559f02ba8f6f00b7f6698f2ba14575a2db77
+    phases:
+      - planning
+      - replanning
+    capabilities: []
+  implement-hosanna-ui-code:
+    path: ../.agents/skills/implement-hosanna-ui-code/SKILL.md
+    version: "2.0.0"
+    digest: 118dc7db0529dbd821a6b5aa9010452457cd2f15ca8ea82bfb34aaf346876558
+    phases:
+      - implementation
+      - repair
+    capabilities: []
+  refactor-hosanna-ui-code:
+    path: ../.agents/skills/refactor-hosanna-ui-code/SKILL.md
+    version: "1.0.0"
+    digest: 7af41a32f311049418e243beaa4e534d22e1ea03de6e12d5cffd2ccea4b392ed
+    phases:
+      - implementation
+      - repair
+    capabilities: []
+  judge-hosanna-ui-code:
+    path: ../.agents/skills/judge-hosanna-ui-code/SKILL.md
+    version: "2.0.0"
+    digest: 3b85fd2e0cb3051d16daa49f0b32738495f35e7ed534bdae4b76a99841bb9ceb
+    phases:
+      - verification
+    capabilities: []
+
+phaseSkills:
+  planning:
+    - hosanna-ui-standards
+    - plan-hosanna-ui-code
+  replanning:
+    - hosanna-ui-standards
+    - plan-hosanna-ui-code
+  implementation:
+    - hosanna-ui-standards
+    - implement-hosanna-ui-code
+    - refactor-hosanna-ui-code
+  repair:
+    - hosanna-ui-standards
+    - implement-hosanna-ui-code
+    - refactor-hosanna-ui-code
+  verification:
+    - hosanna-ui-standards
+    - judge-hosanna-ui-code

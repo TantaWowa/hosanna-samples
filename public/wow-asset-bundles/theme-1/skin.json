@@ -1,0 +1,21 @@
+{
+  "id": "theme-1",
+  "layout": "rail",
+  "brand": "MIDNIGHT / SIGNAL",
+  "edition": "ORBITAL ARCHIVE  /  01",
+  "eyebrow": "A TRANSMISSION FROM THE OUTER REACHES",
+  "title": "THE LAST\nHORIZON",
+  "description": "Beyond the mapped sky, three impossible structures are waking. Enter a monumental collection of speculative worlds, deep-space signals, and stories written in shadow.",
+  "cta": "BEGIN TRANSMISSION",
+  "accent": "#FF8A1F",
+  "foreground": "#F7F0E6",
+  "muted": "#A8A29A",
+  "surface": "#090909E8",
+  "overlay": "#000000B8",
+  "menu": ["HOME", "TRANSMISSIONS", "THE ARCHIVE"],
+  "stories": [
+    { "title": "DARK ORBIT", "meta": "FILM  /  42 MIN" },
+    { "title": "MONOLITH FIELD", "meta": "SERIES  /  6 PARTS" },
+    { "title": "FIRST LIGHT", "meta": "LIVE  /  NOW" }
+  ]
+}

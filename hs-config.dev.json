@@ -1,0 +1,16 @@
+{
+  "environment": "development",
+  "debugFlagsSource": "debug-flags.dev.json",
+  "features": {
+    "remoteDebug": true,
+    "verboseLogging": true,
+    "mockServices": true,
+    "uiInspector": true,
+    "performanceMonitoring": true
+  },
+  "build": {
+    "sourcemaps": true,
+    "minify": false,
+    "optimize": false
+  }
+}

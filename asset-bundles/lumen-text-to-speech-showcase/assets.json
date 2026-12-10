@@ -1,0 +1,59 @@
+{
+  "assets": [
+    {
+      "key": "content/lumen-wow-content.json",
+      "fileName": "content/lumen-wow-content.json",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/backdrops/aurora-coast.jpg",
+      "fileName": "images/collection-view-wow/backdrops/aurora-coast.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/backdrops/desert-observatory.jpg",
+      "fileName": "images/collection-view-wow/backdrops/desert-observatory.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/backdrops/forest-whispers.jpg",
+      "fileName": "images/collection-view-wow/backdrops/forest-whispers.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/backdrops/ocean-luminescence.jpg",
+      "fileName": "images/collection-view-wow/backdrops/ocean-luminescence.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/cards/landscape/aurora-coast.jpg",
+      "fileName": "images/collection-view-wow/cards/landscape/aurora-coast.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/cards/landscape/desert-observatory.jpg",
+      "fileName": "images/collection-view-wow/cards/landscape/desert-observatory.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/cards/landscape/forest-whispers.jpg",
+      "fileName": "images/collection-view-wow/cards/landscape/forest-whispers.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/cards/landscape/ocean-luminescence.jpg",
+      "fileName": "images/collection-view-wow/cards/landscape/ocean-luminescence.jpg",
+      "required": true
+    },
+    {
+      "key": "images/masks/product-page-mask-fhd.png",
+      "fileName": "images/masks/product-page-mask-fhd.png",
+      "required": true
+    },
+    {
+      "key": "images/masks/product-page-mask-hd.png",
+      "fileName": "images/masks/product-page-mask-hd.png",
+      "required": true
+    }
+  ]
+}

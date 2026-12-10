@@ -1,0 +1,18 @@
+---
+description: pstack independent judge for this repo — use judge-hosanna-ui-code; runtime proof via verify-hosanna-samples is evidence only
+alwaysApply: true
+---
+
+# pstack judge (hosanna-samples)
+
+For pstack / poteto-mode independent judgment of a candidate (diff, PR head, worktree, Tawi verification-shaped review), the judge is:
+
+`.agents/skills/judge-hosanna-ui-code/SKILL.md`
+
+Read that skill in full before judging. Spawn it as a **fresh read-only** subagent on the configured `judgment and prose` model when present; never let the implementer judge its own work.
+
+## Split of duties
+
+Do **not** treat green CI, verify-skill success, or an implementer self-report as the judgment.
+
+Outside Tawi, follow the skill’s prose verdict shape. Under Tawi, follow its coordinator JSON contract.

@@ -1,0 +1,484 @@
+{
+  "stories": [
+    {
+      "id": "aurora-coast",
+      "eyebrow": "LUMEN ORIGINAL",
+      "title": "Aurora Coast",
+      "metadata": "4K  /  48 MIN  /  NATURE",
+      "description": "Where the northern sky pours colour across a sleeping ocean.",
+      "accentColor": "#4DE6E8",
+      "backdropUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/backdrops/aurora-coast.jpg",
+      "landscapeUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/cards/landscape/aurora-coast.jpg",
+      "wideUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/cards/wide/aurora-coast.jpg",
+      "portraitUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/cards/portrait/aurora-coast.jpg"
+    },
+    {
+      "id": "glacial-cave",
+      "eyebrow": "EDGE OF SILENCE",
+      "title": "The Blue Silence",
+      "metadata": "4K  /  36 MIN  /  EXPEDITION",
+      "description": "A cathedral of ice, alive with a thousand shades of blue.",
+      "accentColor": "#68B9FF",
+      "backdropUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/backdrops/glacial-cave.jpg",
+      "landscapeUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/cards/landscape/glacial-cave.jpg",
+      "wideUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/cards/wide/glacial-cave.jpg",
+      "portraitUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/cards/portrait/glacial-cave.jpg"
+    },
+    {
+      "id": "desert-observatory",
+      "eyebrow": "A LUMEN FILM",
+      "title": "Afterlight",
+      "metadata": "4K  /  52 MIN  /  COSMOS",
+      "description": "One observatory. One clear night. A universe waiting overhead.",
+      "accentColor": "#FFB24A",
+      "backdropUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/backdrops/desert-observatory.jpg",
+      "landscapeUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/cards/landscape/desert-observatory.jpg",
+      "wideUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/cards/wide/desert-observatory.jpg",
+      "portraitUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/cards/portrait/desert-observatory.jpg"
+    },
+    {
+      "id": "ocean-luminescence",
+      "eyebrow": "PREMIERE",
+      "title": "Midnight Giants",
+      "metadata": "4K  /  44 MIN  /  OCEAN",
+      "description": "Beneath a moonlit surface, the largest stories move in silence.",
+      "accentColor": "#4DE6E8",
+      "backdropUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/backdrops/ocean-luminescence.jpg",
+      "landscapeUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/cards/landscape/ocean-luminescence.jpg",
+      "wideUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/cards/wide/ocean-luminescence.jpg",
+      "portraitUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/cards/portrait/ocean-luminescence.jpg",
+      "videoUrl": "cachefs:/hosanna-assets/lumen-wow/videos/collection-view-wow/ocean-drift.mp4"
+    },
+    {
+      "id": "volcanic-night",
+      "eyebrow": "UNTAMED EARTH",
+      "title": "Fireline",
+      "metadata": "4K  /  41 MIN  /  EARTH",
+      "description": "At the edge of creation, the night glows red.",
+      "accentColor": "#FF6846",
+      "backdropUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/backdrops/volcanic-night.jpg",
+      "landscapeUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/cards/landscape/volcanic-night.jpg",
+      "wideUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/cards/wide/volcanic-night.jpg",
+      "portraitUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/cards/portrait/volcanic-night.jpg"
+    },
+    {
+      "id": "forest-whispers",
+      "eyebrow": "SLOW CINEMA",
+      "title": "Whispering Canopy",
+      "metadata": "4K  /  58 MIN  /  MINDFULNESS",
+      "description": "Follow the first light through a forest breathing in mist.",
+      "accentColor": "#89F0B4",
+      "backdropUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/backdrops/forest-whispers.jpg",
+      "landscapeUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/cards/landscape/forest-whispers.jpg",
+      "wideUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/cards/wide/forest-whispers.jpg",
+      "portraitUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/cards/portrait/forest-whispers.jpg",
+      "videoUrl": "cachefs:/hosanna-assets/lumen-wow/videos/collection-view-wow/forest-breathe.mp4"
+    },
+    {
+      "id": "urban-reflections",
+      "eyebrow": "NIGHT STUDIES",
+      "title": "Neon Rain",
+      "metadata": "4K  /  33 MIN  /  CITY",
+      "description": "A city becomes liquid colour after midnight.",
+      "accentColor": "#E65BD8",
+      "backdropUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/backdrops/urban-reflections.jpg",
+      "landscapeUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/cards/landscape/urban-reflections.jpg",
+      "wideUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/cards/wide/urban-reflections.jpg",
+      "portraitUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/cards/portrait/urban-reflections.jpg",
+      "videoUrl": "cachefs:/hosanna-assets/lumen-wow/videos/collection-view-wow/city-glide.mp4"
+    },
+    {
+      "id": "storm-canyon",
+      "eyebrow": "LUMEN EVENT",
+      "title": "Electric Earth",
+      "metadata": "4K  /  49 MIN  /  WEATHER",
+      "description": "A summer storm turns an ancient canyon into a theatre of light.",
+      "accentColor": "#9B7CFF",
+      "backdropUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/backdrops/storm-canyon.jpg",
+      "landscapeUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/cards/landscape/storm-canyon.jpg",
+      "wideUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/cards/wide/storm-canyon.jpg",
+      "portraitUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/cards/portrait/storm-canyon.jpg"
+    },
+    {
+      "id": "sintel-whiteout",
+      "eyebrow": "SINTEL  /  BLENDER OPEN MOVIE",
+      "title": "Whiteout",
+      "metadata": "OPEN MOVIE  /  FANTASY  /  BLENDER FOUNDATION",
+      "description": "A lone trail across a world erased by snow. Settle on the frame and let the story move.",
+      "accentColor": "#BDEBFF",
+      "backdropUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/motion/sintel-whiteout.jpg",
+      "landscapeUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/motion/sintel-whiteout.jpg",
+      "wideUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/motion/sintel-whiteout.jpg",
+      "portraitUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/motion/sintel-whiteout.jpg",
+      "videoUrl": "cachefs:/hosanna-assets/lumen-wow/videos/collection-view-wow/sintel-whiteout.mp4"
+    },
+    {
+      "id": "sintel-ember-city",
+      "eyebrow": "SINTEL  /  BLENDER OPEN MOVIE",
+      "title": "Ember City",
+      "metadata": "OPEN MOVIE  /  FANTASY  /  BLENDER FOUNDATION",
+      "description": "Through the narrow streets, every shadow carries a fragment of the search.",
+      "accentColor": "#FF9A5E",
+      "backdropUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/motion/sintel-ember-city.jpg",
+      "landscapeUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/motion/sintel-ember-city.jpg",
+      "wideUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/motion/sintel-ember-city.jpg",
+      "portraitUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/motion/sintel-ember-city.jpg",
+      "videoUrl": "cachefs:/hosanna-assets/lumen-wow/videos/collection-view-wow/sintel-ember-city.mp4"
+    },
+    {
+      "id": "sintel-dragonflight",
+      "eyebrow": "SINTEL  /  BLENDER OPEN MOVIE",
+      "title": "Dragonflight",
+      "metadata": "OPEN MOVIE  /  FANTASY  /  BLENDER FOUNDATION",
+      "description": "A sky of fire, a final pursuit, and one unforgettable creature in flight.",
+      "accentColor": "#FFD06A",
+      "backdropUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/motion/sintel-dragonflight.jpg",
+      "landscapeUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/motion/sintel-dragonflight.jpg",
+      "wideUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/motion/sintel-dragonflight.jpg",
+      "portraitUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/motion/sintel-dragonflight.jpg",
+      "videoUrl": "cachefs:/hosanna-assets/lumen-wow/videos/collection-view-wow/sintel-dragonflight.mp4"
+    },
+    {
+      "id": "glass-garden",
+      "eyebrow": "LUMEN WORLDS  /  01",
+      "title": "The Glass Garden",
+      "metadata": "4K  /  IMMERSIVE  /  LUMEN ORIGINAL",
+      "description": "A crystalline sanctuary grows through the mist, alive with water, light and impossible leaves.",
+      "accentColor": "#67F2DD",
+      "backdropUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/masked-worlds/glass-garden.jpg",
+      "landscapeUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/masked-worlds/glass-garden.jpg",
+      "wideUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/masked-worlds/glass-garden.jpg",
+      "portraitUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/masked-worlds/glass-garden.jpg"
+    },
+    {
+      "id": "cloud-monastery",
+      "eyebrow": "LUMEN WORLDS  /  02",
+      "title": "The Cloud Monastery",
+      "metadata": "4K  /  ARCHITECTURE  /  LUMEN ORIGINAL",
+      "description": "Above an ocean of cloud, an ancient observatory keeps watch over the last light.",
+      "accentColor": "#FFC777",
+      "backdropUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/masked-worlds/cloud-monastery.jpg",
+      "landscapeUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/masked-worlds/cloud-monastery.jpg",
+      "wideUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/masked-worlds/cloud-monastery.jpg",
+      "portraitUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/masked-worlds/cloud-monastery.jpg"
+    },
+    {
+      "id": "coral-cathedral",
+      "eyebrow": "LUMEN WORLDS  /  03",
+      "title": "The Coral Cathedral",
+      "metadata": "4K  /  OCEAN  /  LUMEN ORIGINAL",
+      "description": "Enter a living architecture of reef, carved slowly by current, colour and time.",
+      "accentColor": "#55DFF7",
+      "backdropUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/masked-worlds/coral-cathedral.jpg",
+      "landscapeUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/masked-worlds/coral-cathedral.jpg",
+      "wideUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/masked-worlds/coral-cathedral.jpg",
+      "portraitUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/masked-worlds/coral-cathedral.jpg"
+    },
+    {
+      "id": "ember-archive",
+      "eyebrow": "LUMEN WORLDS  /  04",
+      "title": "The Ember Archive",
+      "metadata": "4K  /  DISCOVERY  /  LUMEN ORIGINAL",
+      "description": "Beneath the mountain, every chamber holds a memory warm enough to light the dark.",
+      "accentColor": "#FF9B4A",
+      "backdropUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/masked-worlds/ember-archive.jpg",
+      "landscapeUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/masked-worlds/ember-archive.jpg",
+      "wideUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/masked-worlds/ember-archive.jpg",
+      "portraitUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/masked-worlds/ember-archive.jpg"
+    },
+    {
+      "id": "silver-forest",
+      "eyebrow": "LUMEN WORLDS  /  05",
+      "title": "The Silver Forest",
+      "metadata": "4K  /  DREAMSCAPE  /  LUMEN ORIGINAL",
+      "description": "A moonlit path circles still water, where the forest keeps a perfect second sky.",
+      "accentColor": "#C7C8FF",
+      "backdropUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/masked-worlds/silver-forest.jpg",
+      "landscapeUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/masked-worlds/silver-forest.jpg",
+      "wideUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/masked-worlds/silver-forest.jpg",
+      "portraitUrl": "cachefs:/hosanna-assets/lumen-wow/images/collection-view-wow/masked-worlds/silver-forest.jpg"
+    }
+  ],
+  "journeyRows": [
+    {
+      "id": "lumen-hero-open",
+      "label": "",
+      "settingsKey": "rows.wow.journey.hero",
+      "imageVariant": "backdrop",
+      "storyIds": ["aurora-coast"],
+      "cellStyleKeys": ["cells.wow.hero"]
+    },
+    {
+      "id": "lumen-bottom-shelf",
+      "label": "Continue the journey",
+      "settingsKey": "rows.wow.journey.bottomShelf",
+      "imageVariant": "landscape",
+      "storyIds": ["ocean-luminescence", "glacial-cave", "desert-observatory", "forest-whispers", "urban-reflections", "volcanic-night"],
+      "cellStyleKeys": ["cells.wow.landscape", "cells.wow.landscapeQuiet"]
+    },
+    {
+      "id": "lumen-feature-grid",
+      "label": "Worlds worth entering",
+      "settingsKey": "rows.wow.journey.featureGrid",
+      "imageVariant": "landscape",
+      "storyIds": ["glacial-cave", "volcanic-night", "forest-whispers", "urban-reflections", "desert-observatory", "storm-canyon", "ocean-luminescence", "aurora-coast"],
+      "cellStyleKeys": ["cells.wow.gridOverlay", "cells.wow.gridNumbered"]
+    },
+    {
+      "id": "lumen-wide-editorial",
+      "label": "Epic stories, wider horizons",
+      "settingsKey": "rows.wow.journey.wide",
+      "imageVariant": "wide",
+      "storyIds": ["storm-canyon", "desert-observatory", "ocean-luminescence", "urban-reflections", "aurora-coast"],
+      "cellStyleKeys": ["cells.wow.wideEditorial"]
+    },
+    {
+      "id": "lumen-portrait-collection",
+      "label": "LUMEN Curates",
+      "settingsKey": "rows.wow.journey.portrait",
+      "imageVariant": "portrait",
+      "storyIds": ["volcanic-night", "forest-whispers", "glacial-cave", "urban-reflections", "storm-canyon", "desert-observatory", "ocean-luminescence"],
+      "cellStyleKeys": ["cells.wow.portrait", "cells.wow.portraitEditorial"]
+    },
+    {
+      "id": "lumen-living-previews",
+      "label": "Stories in motion",
+      "settingsKey": "rows.wow.journey.video",
+      "imageVariant": "landscape",
+      "storyIds": ["ocean-luminescence", "urban-reflections", "forest-whispers", "ocean-luminescence", "urban-reflections"],
+      "cellStyleKeys": ["cells.wow.video"]
+    },
+    {
+      "id": "lumen-compact-grid",
+      "label": "One more look",
+      "settingsKey": "rows.wow.journey.compactGrid",
+      "imageVariant": "landscape",
+      "storyIds": ["aurora-coast", "urban-reflections", "volcanic-night", "glacial-cave", "forest-whispers", "storm-canyon", "desert-observatory", "ocean-luminescence", "urban-reflections", "aurora-coast"],
+      "cellStyleKeys": ["cells.wow.compact", "cells.wow.compactLabel"]
+    },
+    {
+      "id": "lumen-hero-close",
+      "label": "",
+      "settingsKey": "rows.wow.journey.closingHero",
+      "imageVariant": "backdrop",
+      "storyIds": ["storm-canyon"],
+      "cellStyleKeys": ["cells.wow.hero"]
+    },
+    {
+      "id": "lumen-cinematic-canvases",
+      "label": "",
+      "settingsKey": "rows.wow.journey.cinematic",
+      "imageVariant": "backdrop",
+      "storyIds": ["ocean-luminescence", "desert-observatory", "forest-whispers", "urban-reflections"],
+      "cellStyleKeys": ["cells.wow.cinematicRounded"]
+    },
+    {
+      "id": "lumen-monument-portraits",
+      "label": "Monumental stories",
+      "settingsKey": "rows.wow.journey.monument",
+      "imageVariant": "portrait",
+      "storyIds": ["volcanic-night", "glacial-cave", "urban-reflections", "forest-whispers", "storm-canyon", "desert-observatory", "ocean-luminescence"],
+      "cellStyleKeys": ["cells.wow.monumentPortrait"]
+    },
+    {
+      "id": "lumen-afterglow-colour",
+      "label": "AFTERGLOW / COLOUR",
+      "settingsKey": "rows.wow.journey.afterglow",
+      "imageVariant": "landscape",
+      "storyIds": ["aurora-coast", "ocean-luminescence", "urban-reflections", "forest-whispers", "glacial-cave"],
+      "cellStyleKeys": ["cells.wow.atmosphereGlass", "cells.wow.atmosphereLine"]
+    },
+    {
+      "id": "lumen-afterglow-wild",
+      "label": "AFTERGLOW / WILD",
+      "settingsKey": "rows.wow.journey.afterglow",
+      "imageVariant": "landscape",
+      "storyIds": ["volcanic-night", "storm-canyon", "desert-observatory", "forest-whispers", "ocean-luminescence"],
+      "cellStyleKeys": ["cells.wow.atmosphereLine", "cells.wow.atmosphereMinimal"]
+    },
+    {
+      "id": "lumen-afterglow-final",
+      "label": "THE LAST LIGHT",
+      "settingsKey": "rows.wow.journey.afterglow",
+      "imageVariant": "landscape",
+      "storyIds": ["desert-observatory", "aurora-coast", "glacial-cave", "storm-canyon", "urban-reflections"],
+      "cellStyleKeys": ["cells.wow.atmosphereMinimal", "cells.wow.atmosphereGlass"]
+    }
+  ],
+  "rowFocusJourneyRows": [
+    {
+      "id": "lumen-focus-aurora-inset",
+      "label": "AURORA / INSET FOCUS",
+      "settingsKey": "rows.wow.focusJourney.auroraInset",
+      "imageVariant": "landscape",
+      "storyIds": ["aurora-coast", "ocean-luminescence", "glacial-cave", "forest-whispers", "urban-reflections", "volcanic-night"],
+      "cellStyleKeys": ["cells.lumenRowFocus.aurora"]
+    },
+    {
+      "id": "lumen-focus-editorial-list",
+      "label": "FIELD NOTES / POSTER FOCUS",
+      "settingsKey": "rows.wow.focusJourney.editorialList",
+      "imageVariant": "wide",
+      "storyIds": ["storm-canyon", "desert-observatory", "ocean-luminescence", "forest-whispers", "urban-reflections"],
+      "cellStyleKeys": ["cells.lumenRowFocus.editorialList"]
+    },
+    {
+      "id": "lumen-focus-prism-image",
+      "label": "PRISM / IMAGE FOCUS",
+      "settingsKey": "rows.wow.focusJourney.prismImage",
+      "imageVariant": "landscape",
+      "storyIds": ["glacial-cave", "volcanic-night", "forest-whispers", "urban-reflections", "desert-observatory", "storm-canyon", "ocean-luminescence", "aurora-coast"],
+      "cellStyleKeys": ["cells.lumenRowFocus.prism"]
+    },
+    {
+      "id": "lumen-focus-signal-colour",
+      "label": "SIGNAL / COLOUR FOCUS",
+      "settingsKey": "rows.wow.focusJourney.signalColour",
+      "imageVariant": "portrait",
+      "storyIds": ["volcanic-night", "forest-whispers", "glacial-cave", "urban-reflections", "storm-canyon", "desert-observatory"],
+      "cellStyleKeys": ["cells.lumenRowFocus.signalPortrait"]
+    },
+    {
+      "id": "lumen-focus-quiet-shelf",
+      "label": "QUIET SHELF / NO INDICATOR",
+      "settingsKey": "rows.wow.focusJourney.quietShelf",
+      "imageVariant": "wide",
+      "storyIds": ["storm-canyon", "desert-observatory", "ocean-luminescence", "urban-reflections"],
+      "cellStyleKeys": ["cells.lumenRowFocus.quiet"]
+    },
+    {
+      "id": "lumen-focus-closing-canvas",
+      "label": "",
+      "settingsKey": "rows.wow.focusJourney.closingCanvas",
+      "imageVariant": "backdrop",
+      "storyIds": ["storm-canyon"],
+      "cellStyleKeys": ["cells.lumenRowFocus.closingCanvas"]
+    }
+  ],
+  "atmosphereRows": [
+    {
+      "id": "atmosphere-dream-colour",
+      "label": "DREAM IN COLOUR",
+      "settingsKey": "rows.wow.atmosphere.cyan",
+      "imageVariant": "landscape",
+      "storyIds": ["aurora-coast", "glacial-cave", "ocean-luminescence", "forest-whispers", "urban-reflections"],
+      "cellStyleKeys": ["cells.wow.atmosphereGlass", "cells.wow.atmosphereLine"]
+    },
+    {
+      "id": "atmosphere-wild-dark",
+      "label": "WILD AFTER DARK",
+      "settingsKey": "rows.wow.atmosphere.violet",
+      "imageVariant": "landscape",
+      "storyIds": ["volcanic-night", "storm-canyon", "desert-observatory", "forest-whispers", "ocean-luminescence"],
+      "cellStyleKeys": ["cells.wow.atmosphereLine", "cells.wow.atmosphereGlass"]
+    },
+    {
+      "id": "atmosphere-weather",
+      "label": "CITY / WEATHER",
+      "settingsKey": "rows.wow.atmosphere.amber",
+      "imageVariant": "landscape",
+      "storyIds": ["urban-reflections", "storm-canyon", "glacial-cave", "ocean-luminescence", "volcanic-night"],
+      "cellStyleKeys": ["cells.wow.atmosphereGlass", "cells.wow.atmosphereMinimal"]
+    },
+    {
+      "id": "atmosphere-horizon",
+      "label": "BEYOND THE HORIZON",
+      "settingsKey": "rows.wow.atmosphere.quiet",
+      "imageVariant": "landscape",
+      "storyIds": ["desert-observatory", "aurora-coast", "volcanic-night", "ocean-luminescence", "forest-whispers"],
+      "cellStyleKeys": ["cells.wow.atmosphereMinimal", "cells.wow.atmosphereLine"]
+    },
+    {
+      "id": "atmosphere-finale",
+      "label": "THE LUMEN EDIT",
+      "settingsKey": "rows.wow.atmosphere.cyan",
+      "imageVariant": "landscape",
+      "storyIds": ["storm-canyon", "forest-whispers", "urban-reflections", "glacial-cave", "aurora-coast"],
+      "cellStyleKeys": ["cells.wow.atmosphereLine", "cells.wow.atmosphereGlass"]
+    }
+  ],
+  "motionRows": [
+    {
+      "id": "lumen-motion-hero",
+      "label": "",
+      "settingsKey": "rows.wow.motion.hero",
+      "imageVariant": "backdrop",
+      "storyIds": ["sintel-whiteout", "sintel-ember-city", "sintel-dragonflight"],
+      "cellStyleKeys": ["cells.wow.motionHeroVideo"]
+    },
+    {
+      "id": "lumen-motion-editorial",
+      "label": "The story stays in motion",
+      "settingsKey": "rows.wow.motion.editorial",
+      "imageVariant": "backdrop",
+      "storyIds": ["sintel-ember-city", "sintel-dragonflight", "sintel-whiteout", "sintel-ember-city"],
+      "cellStyleKeys": ["cells.wow.motionPipEditorial"]
+    },
+    {
+      "id": "lumen-motion-feature",
+      "label": "Big pictures, living details",
+      "settingsKey": "rows.wow.motion.feature",
+      "imageVariant": "backdrop",
+      "storyIds": ["sintel-dragonflight", "sintel-whiteout", "sintel-ember-city", "sintel-dragonflight", "sintel-whiteout"],
+      "cellStyleKeys": ["cells.wow.motionPipFeature"]
+    },
+    {
+      "id": "lumen-motion-portrait",
+      "label": "Portrait cinema",
+      "settingsKey": "rows.wow.motion.portrait",
+      "imageVariant": "backdrop",
+      "storyIds": ["sintel-whiteout", "sintel-ember-city", "sintel-dragonflight", "sintel-whiteout", "sintel-ember-city"],
+      "cellStyleKeys": ["cells.wow.motionPipPortrait"]
+    }
+  ],
+  "maskedWorldRows": [
+    {
+      "id": "lumen-masked-hero-reel",
+      "label": "",
+      "settingsKey": "rows.wow.maskedWorlds.hero",
+      "imageVariant": "backdrop",
+      "storyIds": ["glass-garden", "cloud-monastery", "coral-cathedral", "ember-archive", "silver-forest"],
+      "cellStyleKeys": ["cells.wow.maskedWorldsHero"]
+    },
+    {
+      "id": "lumen-masked-glass-garden",
+      "label": "",
+      "settingsKey": "rows.wow.maskedWorlds.single",
+      "imageVariant": "backdrop",
+      "storyIds": ["glass-garden"],
+      "cellStyleKeys": ["cells.wow.maskedWorlds"]
+    },
+    {
+      "id": "lumen-masked-cloud-monastery",
+      "label": "",
+      "settingsKey": "rows.wow.maskedWorlds.single",
+      "imageVariant": "backdrop",
+      "storyIds": ["cloud-monastery"],
+      "cellStyleKeys": ["cells.wow.maskedWorlds"]
+    },
+    {
+      "id": "lumen-masked-coral-cathedral",
+      "label": "",
+      "settingsKey": "rows.wow.maskedWorlds.single",
+      "imageVariant": "backdrop",
+      "storyIds": ["coral-cathedral"],
+      "cellStyleKeys": ["cells.wow.maskedWorlds"]
+    },
+    {
+      "id": "lumen-masked-ember-archive",
+      "label": "",
+      "settingsKey": "rows.wow.maskedWorlds.single",
+      "imageVariant": "backdrop",
+      "storyIds": ["ember-archive"],
+      "cellStyleKeys": ["cells.wow.maskedWorlds"]
+    },
+    {
+      "id": "lumen-masked-silver-forest",
+      "label": "",
+      "settingsKey": "rows.wow.maskedWorlds.single",
+      "imageVariant": "backdrop",
+      "storyIds": ["silver-forest"],
+      "cellStyleKeys": ["cells.wow.maskedWorlds"]
+    }
+  ]
+}

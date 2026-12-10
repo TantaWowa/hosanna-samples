@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "defaults": {
+    "appName": "hosanna-samples",
+    "codeBundle": {
+      "version": "samples-packaged-v1"
+    },
+    "vitePort": 5170,
+    "appConfigCompiler": {
+      "enabled": true,
+      "bundleId": "hosanna-samples-theme",
+      "bundleRevision": "1",
+      "bundleConfigKey": "compiledTheme",
+      "bundleOutputDir": "public/asset-bundles",
+      "assetUrlRoot": "/asset-bundles",
+      "staticBundleManifest": "asset-bundles/static-bundles.json"
+    },
+    "environments": {
+      "dev": {
+        "appConfigCompiler": {
+          "shapeDelivery": "bundled",
+          "fontDelivery": "bundled"
+        }
+      },
+      "prod": {
+        "appConfigCompiler": {
+          "shapeDelivery": "bundled",
+          "fontDelivery": "bundled"
+        }
+      }
+    },
+    "platforms": {
+      "browser": {
+        "target": "emulator",
+        "vitePort": 5170,
+        "appConfigCompiler": {
+          "expression": "tv"
+        }
+      },
+      "roku": {
+        "target": "device",
+        "appConfig": "roku",
+        "hsconfig": "platforms/hsconfig-roku.dev.json",
+        "appConfigCompiler": {
+          "input": "app.config.roku.json",
+          "shapeDelivery": "runtime",
+          "fontDelivery": "embedded"
+        },
+        "files": [
+          "manifest",
+          "source/**/*.brs",
+          "components/**/*.brs",
+          "components/**/*.xml",
+          "assets/**/*",
+          "!**/*.map",
+          "!assets/videos/wow-samples/**",
+          "!assets/audio/rigs/sound-rig/background.mp3"
+        ]
+      }
+    }
+  },
+  "apps": {
+    "browser-emulator": {
+      "platforms": {
+        "browser": {
+          "target": "emulator"
+        }
+      }
+    }
+  }
+}

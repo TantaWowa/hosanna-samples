@@ -1,0 +1,7 @@
+{
+  "note": "Roku-only SDK. Run npm run sdk:use-local to share ../hosanna-ui with the other sample app.",
+  "distribution": "git",
+  "transpiler-version": "1.50.0",
+  "git-url": "https://github.com/TantaWowa/hosanna-ui.git",
+  "branch": "main"
+}

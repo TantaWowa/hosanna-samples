@@ -1,0 +1,39 @@
+{
+  "assets": [
+    {
+      "key": "content/lumen-wow-content.json",
+      "fileName": "content/lumen-wow-content.json",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/motion/sintel-dragonflight.jpg",
+      "fileName": "images/collection-view-wow/motion/sintel-dragonflight.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/motion/sintel-ember-city.jpg",
+      "fileName": "images/collection-view-wow/motion/sintel-ember-city.jpg",
+      "required": true
+    },
+    {
+      "key": "images/collection-view-wow/motion/sintel-whiteout.jpg",
+      "fileName": "images/collection-view-wow/motion/sintel-whiteout.jpg",
+      "required": true
+    },
+    {
+      "key": "videos/collection-view-wow/sintel-dragonflight.mp4",
+      "fileName": "videos/collection-view-wow/sintel-dragonflight.mp4",
+      "required": true
+    },
+    {
+      "key": "videos/collection-view-wow/sintel-ember-city.mp4",
+      "fileName": "videos/collection-view-wow/sintel-ember-city.mp4",
+      "required": true
+    },
+    {
+      "key": "videos/collection-view-wow/sintel-whiteout.mp4",
+      "fileName": "videos/collection-view-wow/sintel-whiteout.mp4",
+      "required": true
+    }
+  ]
+}

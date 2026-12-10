@@ -1,0 +1,4 @@
+interface:
+  display_name: "Implement Hosanna UI Code"
+  short_description: "Implement approved Hosanna plans safely"
+  default_prompt: "Use $implement-hosanna-ui-code to implement this approved Hosanna plan safely."
