@@ -6,11 +6,11 @@ all of [README.md](../README.md),
 [integration/README.md](../integration/README.md), or
 [package.json](../package.json). Read only the relevant route.
 
-[hosanna.json](../hosanna.json) declares the Git distribution and compiler
-version. In this workspace, `npm run sdk:use-local` selects the sibling
-`../hosanna-ui` source through a private HST override. Record the resolved
-source path and revision (or note an uncommitted initial checkout) used for
-validation; use `npx hst config source show` to inspect the active selection.
+[package.json](../package.json) and the lockfile select the npm SDK, tools
+and compiler. In this workspace, `npm run sdk:use-local` links the sibling
+`../hosanna-ui` through npm without changing the lockfile. Record the resolved
+source path and revision used for validation. Check the active selection
+with `realpath hosanna-ui` and `npx hst compiler:status`.
 
 ## Route operational work
 

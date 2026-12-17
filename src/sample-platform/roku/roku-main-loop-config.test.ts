@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { execFileSync } from 'node:child_process';
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, realpathSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 const repoRoot = resolve(__dirname, '../../..');
@@ -24,7 +24,8 @@ const allRokuHsConfigs = allRokuHsConfigPaths.map(configPath => ({
   config: JSON.parse(readFileSync(resolve(repoRoot, configPath), 'utf8')),
 }));
 const tsConfig = JSON.parse(readFileSync(resolve(repoRoot, 'tsconfig.roku.json'), 'utf8'));
-const hosannaConfig = JSON.parse(readFileSync(resolve(repoRoot, 'hosanna.json'), 'utf8'));
+const appPackage = JSON.parse(readFileSync(resolve(repoRoot, 'package.json'), 'utf8'));
+const lock = JSON.parse(readFileSync(resolve(repoRoot, 'package-lock.json'), 'utf8'));
 const appMainPath = resolve(repoRoot, 'platforms/roku/src/source/main.brs');
 const frameworkMainPath = resolve(repoRoot, 'src/hosanna-bridge-targets/roku/main.brs');
 const devHsConfig = appHsConfigs.find(({ path }) => path.endsWith('.dev.json'))?.config;
@@ -32,9 +33,13 @@ const debugHsConfig = appHsConfigs.find(({ path }) => path.endsWith('.debug.json
 const prodHsConfig = appHsConfigs.find(({ path }) => path.endsWith('.prod.json'))?.config;
 
 describe('Roku main loop framework entrypoint config', () => {
-  it('uses the released compiler with merged framework main', () => {
-    expect(hosannaConfig['transpiler-version']).toBe('1.50.0');
-    expect(hosannaConfig.branch).toBe('main');
+  it('locks the released compiler and uses the framework selected by npm', () => {
+    const compiler = appPackage.devDependencies['@tantawowa/hsc'];
+    expect(compiler).toBe('1.61.0');
+    expect(lock.packages['node_modules/@tantawowa/hsc'].version).toBe(compiler);
+    expect(realpathSync(resolve(repoRoot, 'hosanna-ui'))).toBe(
+      realpathSync(resolve(repoRoot, 'node_modules/@tantawowa/hosanna-ui'))
+    );
   });
 
   it('includes the framework Roku bridge target TypeScript folder', () => {

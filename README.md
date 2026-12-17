@@ -2,7 +2,7 @@
 
 Roku UI examples built with [Hosanna UI](https://github.com/TantaWowa/hosanna-ui): controls, navigation, collections, dialogs, and video playback.
 
-Run and edit the samples in the browser without the Hosanna compiler or a compiler license. Building the supplied Roku application requires the separately licensed Hosanna compiler, which remains proprietary and closed source.
+The browser simulator runs without invoking the compiler. For Roku builds, npm installs the proprietary Hosanna compiler under its bundled binary license. No license key is required.
 
 ## Browser quick start
 
@@ -33,18 +33,16 @@ The browser simulator is for developing the Roku application. Verify playback, r
 
 ## One shared framework checkout
 
-`npm run sdk:use-local` uses HST shared-source mode to create `samples/hosanna-ui -> ../hosanna-ui` and maintain the framework links under `src/`. Run it in each new application checkout. Inspect the selection with:
+`npm run sdk:use-local` links `../hosanna-ui` through npm for this checkout only and runs `hst sdk:install` to maintain the framework links under `src/`. Run it again after `npm ci` to use your sibling checkout. Check the active framework with `realpath hosanna-ui`.
 
-```sh
-npx hst config source show
-```
+If you previously used the Git SDK installer, run `npx hst sdk:migrate --replace-existing` once after `npm ci` and before `npm run sdk:use-local`. To use the published SDK instead, run `npm ci` and `npx hst sdk:install`.
 
 The [game samples](https://github.com/TantaWowa/hosanna-games-public) can use that same framework:
 
 ```text
 hosanna-workspace/
   hosanna-ui/
-  samples/hosanna-ui -> ../hosanna-ui
+  samples/hosanna-ui -> node_modules/@tantawowa/hosanna-ui -> ../hosanna-ui
   games-samples/hosanna-ui -> ../hosanna-ui
 ```
 
@@ -54,15 +52,16 @@ Framework edits are shared by both applications. The source selection, generated
 
 The supplied Roku build uses the Hosanna compiler (`hsc`) to compile TypeScript into BrightScript and SceneGraph. Compiler access is licensed separately from this sample code.
 
-This checkout uses the compiler selected by [hosanna.json](hosanna.json) and the version of Hosanna Tools in its lockfile. Configure that toolchain before running a production Roku build.
+Keep optional dependencies enabled during `npm ci` so npm installs the native compiler for macOS or glibc-based Linux on x64 or arm64. Check the version pinned in [package.json](package.json) and the lockfile before building.
 
 ```sh
+npx hst compiler:status
 npm run roku:build:prod
 ```
 
 The generated package tree is `platforms/roku/src/`. To create a local sideload ZIP, run `npm run roku:bundle`; it builds production output and writes `out/roku-deploy.zip`.
 
-For device development, configure your Roku address and developer password locally, then use `npm run roku:run:dev`. Keep license keys and device credentials out of commits. See the [Roku build guide](https://tantawowa.github.io/hosanna-ui/docs/environment-setup-building-for-roku) for the device workflow.
+For device development, configure your Roku address and developer password locally, then use `npm run roku:run:dev`. Keep device credentials out of commits. See the [Roku build guide](https://tantawowa.github.io/hosanna-ui/docs/environment-setup-building-for-roku) for the device workflow.
 
 ## Checks and source
 
