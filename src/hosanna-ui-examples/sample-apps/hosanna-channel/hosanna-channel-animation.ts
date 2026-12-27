@@ -125,8 +125,7 @@ import type { ISGNGroup } from '@hs-src/hosanna-bridge-targets/common/sg-api';
 export function diagnoseSGTranslationTypes(renderer: ISGNGroup): void {
   const TAG = '[SG-DIAG]';
   const saved = renderer.translation;
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  const r = renderer as any;
+  const r = renderer;
 
   console.info(TAG + ' ===== SG translation type diagnosis START =====');
   console.info(TAG + ' Saved original translation: [' + saved[0] + ', ' + saved[1] + ']');
@@ -163,18 +162,17 @@ export function diagnoseSGTranslationTypes(renderer: ISGNGroup): void {
   console.info(TAG + ' ===== SG translation type diagnosis END =====');
 }
 
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
-function testTranslation(r: any, saved: [number, number], TAG: string, label: string, value: any): void {
+function testTranslation(r: { translation: unknown }, saved: [number, number], TAG: string, label: string, value: unknown): void {
   try {
     r.translation = value;
     const rb = r.translation;
-    if (rb != null && rb.length >= 2) {
-      console.info(TAG + ' PASS  "' + label + '" -> readBack=[' + rb[0] + ', ' + rb[1] + ']');
+    if ((Array.isArray(rb) || typeof rb === 'string') && rb.length >= 2) {
+      console.info(TAG + ' PASS  "' + label + '" -> readBack=[' + String(rb[0]) + ', ' + String(rb[1]) + ']');
     } else {
-      console.info(TAG + ' PASS  "' + label + '" -> readBack=' + rb);
+      console.info(TAG + ' PASS  "' + label + '" -> readBack=' + String(rb));
     }
   } catch (e) {
-    console.info(TAG + ' ERROR "' + label + '" -> threw: ' + e);
+    console.info(TAG + ' ERROR "' + label + '" -> threw: ' + String(e));
   }
   try { r.translation = saved; } catch (_e) { /* reset */ }
 }

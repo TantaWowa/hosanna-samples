@@ -319,7 +319,7 @@ export class DetailsScreenAnimatedView extends BaseExampleScreenView<DetailsScre
 
   private loadData(): void {
     setTimeout(() => {
-      const pageData = JSON.parse(ReadAsciiFile('pkg:/assets/meta/mock-data/detailsScreenData.json'));
+      const pageData: IProductData = JSON.parse(ReadAsciiFile('pkg:/assets/meta/mock-data/detailsScreenData.json'));
       this.tabs = this.getTabsFromPageData(pageData)
       if (this.selectedTabIndex === undefined && this.tabs.length > 0) {
         this.selectedTabIndex = 0;
