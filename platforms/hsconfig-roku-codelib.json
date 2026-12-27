@@ -26,7 +26,6 @@
   "rootDir": "..",
   "cwd": "..",
   "excludedFiles": [
-    "src/hosanna-bridge-core/AppUtils.ts",
     "**/*.test.ts",
     "src-generated",
     "src-generated/**",

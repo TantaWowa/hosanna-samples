@@ -45,10 +45,8 @@ export class HosannaChannelLiveTVScreenView extends BaseHosannaChannelViewView<H
   }
 
   private computeHeroRowWidths(_row: unknown, content: unknown): { widths: number[]; positions: number[] } {
-    // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    const c = content as any;
-    // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    const r = _row as any;
+    const c = content as { items?: unknown[] } | undefined;
+    const r = _row as { cellPadding?: number } | undefined;
     let itemCount = 0;
     if (c != null && c.items != null) {
       itemCount = c.items.length;

@@ -6,32 +6,30 @@ The browser simulator runs without invoking the compiler. For Roku builds, npm i
 
 ## Browser quick start
 
-Use Node.js **24.17.0**, npm, and Git. Clone the framework and samples as sibling directories:
+Use Node.js **24.17.0**, npm and Git. A fresh checkout uses the published SDK and compiler pinned in [package.json](package.json).
 
 ```sh
-mkdir hosanna-workspace
-cd hosanna-workspace
-git clone https://github.com/TantaWowa/hosanna-ui.git hosanna-ui
 git clone https://github.com/TantaWowa/hosanna-samples.git samples
-
-cd hosanna-ui
-nvm use
-npm ci
-npm run generate
-
-cd ../samples
-npm ci
-npm run sdk:use-local
+cd samples
+npm ci --include=optional
+npx hst sdk:install
 npm run dev
 ```
-
-If you do not use nvm, select Node.js 24.17.0 with your preferred version manager. If the repositories are already cloned, start with the commands inside `hosanna-ui/`.
 
 Open **http://localhost:5170**. The development command starts code generation, Vite, and the configured debugger services. Use the arrow keys to move focus, Enter for OK, and Backspace for Back. Click the app background first if a browser text field has keyboard focus.
 
 The browser simulator is for developing the Roku application. Verify playback, remote timing, memory, and performance on Roku hardware before release.
 
 ## One shared framework checkout
+
+To work on the framework and samples together, start in the samples repository with its dependencies installed. Clone the framework next to it and switch this checkout to local source.
+
+```sh
+git clone https://github.com/TantaWowa/hosanna-ui.git ../hosanna-ui
+(cd ../hosanna-ui && npm ci && npm run generate)
+npm run sdk:use-local
+realpath hosanna-ui
+```
 
 `npm run sdk:use-local` links `../hosanna-ui` through npm for this checkout only and runs `hst sdk:install` to maintain the framework links under `src/`. Run it again after `npm ci` to use your sibling checkout. Check the active framework with `realpath hosanna-ui`.
 

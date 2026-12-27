@@ -1,32 +1,32 @@
 /* eslint-disable @typescript-eslint/no-unused-vars */
 // hs:no-module
-import { ILaunchArgs, ISystemEvent } from '@hs-src/hosanna-ui/hosanna-api';
-import { ExampleApp } from '../ExampleApp';
+import type { ISGROTimespan } from '@hs-src/hosanna-bridge-core/brs-api';
 import { HsDate } from '@hs-src/hosanna-bridge-core/hs-date';
+import type { IROSGNodeEvent } from '@hs-src/hosanna-bridge-targets/common/sg-api';
+import type { IHosannaScene, ILaunchArgs, ISystemEvent } from '@hs-src/hosanna-ui/hosanna-api';
+import type { IHosannaCurrentDesignResolution } from '@hs-src/hosanna-ui/lib/HosannaDeviceUpdateManager';
+import { ExampleApp } from '../ExampleApp';
 
-function hosanna_app_init(launchArgs: ILaunchArgs) {
+interface SampleScene {
+  top: IHosannaScene;
+  fpsTimer: ISGROTimespan;
+  app: ExampleApp;
+}
+
+function hosanna_app_init(this: SampleScene, launchArgs: ILaunchArgs) {
   hs_native_log('Hosanna app started');
   hs_native_roku('hs_core_init()');
 
-  // @ts-expect-error - top is a global object in Roku, and this is on m
-  this.fpsTimer = createObject("roTimeSpan")
+  this.fpsTimer = CreateObject<ISGROTimespan>('roTimeSpan');
   HsDate.sharedDate = new HsDate();
 
   hackBaseAppDependencies();
-  // @ts-expect-error - top is a global object in Roku, and this is on m
   this.app = new ExampleApp(this.top, launchArgs);
-   // @ts-expect-error - top is a global object in Roku, and this is on m
-  this.top.observeField("currentDesignResolution", hs_onCurrentDesignResolutionChanged)
-
+  this.top.observeField('currentDesignResolution', hs_onCurrentDesignResolutionChanged);
 }
 
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
-function hs_app_tick(event: any = undefined) {
-  // this.app.tick(this.fpsTimer.totalmilliseconds());
-  // @ts-expect-error - top is a global object in Roku
-  this.app.tick(16); //hardcoded 60fps for now
-  //// @ts-expect-error - top is a global object in Roku, and this is on m
-  // this.fpsTimer.Mark();
+function hs_app_tick(this: { app: { tick(delta: number): void } }, event: unknown = undefined) {
+  this.app.tick(16);
 }
 
 /**
@@ -72,15 +72,13 @@ function hackBaseAppDependencies() {
     warning: 'WARNING: Temporary instancePool object, so we can create a baseApp, whicn ectends BaseView, and injects this IOC item',
   }
 }
-function hs_onSystemEvent(event: ISystemEvent) {
-  console.info("Received input event", event);
-  // @ts-expect-error - top is a global object in Roku, and this is on m
-  return this.app.onSystemEvent(event as ISystemEvent);
+
+function hs_onSystemEvent(this: SampleScene, event: ISystemEvent) {
+  console.info('Received input event', event);
+  return this.app.onSystemEvent(event);
 }
 
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
-function hs_onCurrentDesignResolutionChanged(event: any) {
-  // @ts-expect-error - top is a global object in Roku, and this is on m
+function hs_onCurrentDesignResolutionChanged(this: SampleScene, event: IROSGNodeEvent<IHosannaCurrentDesignResolution>) {
   return this.app.onCurrentDesignResolutionChanged(event.getData());
 }
 

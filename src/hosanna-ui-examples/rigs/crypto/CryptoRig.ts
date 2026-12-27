@@ -173,7 +173,7 @@ export class CryptoRigView extends BaseExampleScreenView<CryptoRigState> {
     ];
   }
 
-  private async executeCryptoOp(): Promise<void> {
+  private executeCryptoOp(): void {
     try {
       switch (this.selectedOp) {
         case CryptoOp.Base64Encode: {
@@ -208,9 +208,9 @@ export class CryptoRigView extends BaseExampleScreenView<CryptoRigState> {
           break;
         }
       }
-      // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    } catch (e: any) {
-      this.result = '[Exception] ' + e.message;
+    } catch (error: unknown) {
+      const message = error && typeof error === 'object' && !Array.isArray(error) && 'message' in error ? error.message : undefined;
+      this.result = '[Exception] ' + String(message);
     }
   }
 

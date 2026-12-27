@@ -7,7 +7,7 @@ export { VariableSizeRepeaterRigViewStruct, VariableSizeRepeaterRig };
 
 import { state, view } from '@hs-src/hosanna-ui/lib/decorators';
 import { BaseExampleScreenView } from '../BaseExampleScreen';
- 
+
 import { ViewStruct, ViewState, FocusChildChangeEvent, IHosannaView } from '@hs-src/hosanna-ui/views/lib/view-api';
 
 import { JsonData } from '@hs-src/hosanna-ui/async/AsyncApi';
@@ -139,7 +139,7 @@ export class VariableSizeRepeaterRigView extends BaseExampleScreenView<VariableS
           }
           return item.size;
         })
-        .getView((item: JsonData, index: number) =>
+        .getView((item: Partial<ISimpleItem>, index: number) =>
           Group([
             Rectangle({
               color: '#ff0000',
