@@ -35,7 +35,7 @@ const prodHsConfig = appHsConfigs.find(({ path }) => path.endsWith('.prod.json')
 describe('Roku main loop framework entrypoint config', () => {
   it('locks the released compiler and uses the framework selected by npm', () => {
     const compiler = appPackage.devDependencies['@tantawowa/hsc'];
-    expect(compiler).toBe('2.3.0');
+    expect(compiler).toBe('2.4.0');
     expect(lock.packages['node_modules/@tantawowa/hsc'].version).toBe(compiler);
     expect(realpathSync(resolve(repoRoot, 'hosanna-ui'))).toBe(
       realpathSync(resolve(repoRoot, 'node_modules/@tantawowa/hosanna-ui'))
