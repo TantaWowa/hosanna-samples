@@ -9,7 +9,7 @@ test('applies fragment callbacks, data changes, status, and variable width', asy
   await waitForText(
     hs,
     hs.control.byId('fragmentCallbackStatus'),
-    /^Mount: \d+ \| Unmount: \d+ \| Status: \d+ \| Data: \d+$/,
+    /^Mount: 1 \| Unmount: 0 \| Status: \d+ \| Data: \d+$/,
   );
 
   await hs.remote.press('Right');
@@ -23,7 +23,7 @@ test('applies fragment callbacks, data changes, status, and variable width', asy
   const changed = await waitForText(
     hs,
     hs.control.byId('fragmentCallbackStatus'),
-    /^Mount: \d+ \| Unmount: \d+ \| Status: \d+ \| Data: [1-9]\d*$/,
+    /^Mount: 1 \| Unmount: 0 \| Status: \d+ \| Data: [1-9]\d*$/,
   );
   expect(semanticText(changed)).toMatch(/Data: [1-9]\d*$/);
 
@@ -31,7 +31,7 @@ test('applies fragment callbacks, data changes, status, and variable width', asy
   const statusAfterSelect = await waitForText(
     hs,
     hs.control.byId('fragmentCallbackStatus'),
-    /^Mount: \d+ \| Unmount: \d+ \| Status: [1-9]\d* \| Data: \d+$/,
+    /^Mount: 1 \| Unmount: 0 \| Status: [1-9]\d* \| Data: \d+$/,
   );
   expect(semanticText(statusAfterSelect)).toMatch(/Status: [1-9]\d*/);
 });
