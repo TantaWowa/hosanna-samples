@@ -7,9 +7,8 @@ import { BaseExampleScreenView } from '../BaseExampleScreen';
 import { ViewStruct, ViewState } from '@hs-src/hosanna-ui/views/lib/view-api';
 import { VGroup } from '@hs-src/hosanna-ui/views/groups/VGroup';
 import { HGroup } from '@hs-src/hosanna-ui/views/groups/HGroup';
-import { Label } from '@hs-src/hosanna-ui/views/primitives/Label';
+import { Label, type LabelView } from '@hs-src/hosanna-ui/views/primitives/Label';
 import { FragmentView, FragmentViewView } from '@hs-src/hosanna-ui/views/controls/FragmentView';
-import { inject } from '@hs-src/hosanna-bridge-core/decorators';
 import { IViewFragmentProvider } from '@hs-src/hosanna-ui/views/lib/ViewFragmentProvider';
 import { ViewFragmentCallbackType, ViewFragmentCallbackHandler, IViewFragmentStyle } from '@hs-src/hosanna-ui/views/lib/AppConfig';
 import type { HsInputEvent } from '@hs-src/hosanna-bridge-lib/IFocusManager';
@@ -23,8 +22,6 @@ export interface FragmentViewRigState extends ViewState { }
 
 @view('FragmentViewRig')
 export class FragmentViewRigView extends BaseExampleScreenView<FragmentViewRigState> {
-  @inject() private viewFragmentProvider!: IViewFragmentProvider;
-
   @state private callbackDemoStyleKey = 'fragmentViewRig.callbackDemo';
   @state private variableWidthStyleKey = 'fragmentViewRig.variableWidth';
 
@@ -76,10 +73,10 @@ export class FragmentViewRigView extends BaseExampleScreenView<FragmentViewRigSt
   @state private callbackDemoStatus = ViewStatus.Normal;
   @state private variableWidthStatus = ViewStatus.Normal;
 
-  @state private mountCount = 0;
-  @state private unmountCount = 0;
-  @state private statusChangeCount = 0;
-  @state private dataChangeCount = 0;
+  private mountCount = 0;
+  private unmountCount = 0;
+  private statusChangeCount = 0;
+  private dataChangeCount = 0;
 
   @state private posterWidth = 384;
 
@@ -88,51 +85,62 @@ export class FragmentViewRigView extends BaseExampleScreenView<FragmentViewRigSt
 
   constructor() {
     super();
-    this.registerCallbacks();
-    this.registerVariableWidthFunctions();
     this.prepareFragmentStyles();
   }
 
-  private registerCallbacks() {
-    // Register callback handlers for the rig's own callbacks
-    this.viewFragmentProvider.registerViewFragmentCallback<ViewFragmentCallbackHandler>(
+  static registerCallbacks(provider: IViewFragmentProvider): void {
+    provider.registerViewFragmentCallback<ViewFragmentCallbackHandler>(
       ViewFragmentCallbackType.OnMount,
       'fragmentViewRigMount',
       (host, fragment, data, status) => {
         console.info(`[FragmentViewRig] onMount callback: fragment ${fragment.id} mounted`);
-        this.mountCount++;
+        const owner = (host as FragmentViewView).viewOwner as FragmentViewRigView | undefined;
+        if (owner) {
+          owner.mountCount++;
+          owner.refreshCallbackStatus();
+        }
       }
     );
 
-    this.viewFragmentProvider.registerViewFragmentCallback<ViewFragmentCallbackHandler>(
+    provider.registerViewFragmentCallback<ViewFragmentCallbackHandler>(
       ViewFragmentCallbackType.OnUnmount,
       'fragmentViewRigUnmount',
       (host, fragment, data, status) => {
         console.info(`[FragmentViewRig] onUnmount callback: fragment ${fragment.id} unmounted`);
-        this.unmountCount++;
+        const owner = (host as FragmentViewView).viewOwner as FragmentViewRigView | undefined;
+        if (owner) {
+          owner.unmountCount++;
+          owner.refreshCallbackStatus();
+        }
       }
     );
 
-    this.viewFragmentProvider.registerViewFragmentCallback<ViewFragmentCallbackHandler>(
+    provider.registerViewFragmentCallback<ViewFragmentCallbackHandler>(
       ViewFragmentCallbackType.OnApplyViewStatus,
       'fragmentViewRigApplyViewStatus',
       (host, fragment, data, status) => {
         console.info(`[FragmentViewRig] onApplyViewStatus callback: fragment ${fragment.id} status changed to ${status}`);
-        this.statusChangeCount++;
+        const owner = (host as FragmentViewView).viewOwner as FragmentViewRigView | undefined;
+        if (owner) {
+          owner.statusChangeCount++;
+          owner.refreshCallbackStatus();
+        }
       }
     );
 
-    this.viewFragmentProvider.registerViewFragmentCallback<ViewFragmentCallbackHandler>(
+    provider.registerViewFragmentCallback<ViewFragmentCallbackHandler>(
       ViewFragmentCallbackType.OnDataChange,
       'fragmentViewRigDataChange',
       (host, fragment, data, status) => {
         console.info(`[FragmentViewRig] onDataChange callback: fragment ${fragment.id} data changed`, data);
-        this.dataChangeCount++;
+        const owner = (host as FragmentViewView).viewOwner as FragmentViewRigView | undefined;
+        if (owner) {
+          owner.dataChangeCount++;
+          owner.refreshCallbackStatus();
+        }
       }
     );
-  }
 
-  private registerVariableWidthFunctions() {
     // Shared layout function that handles all layout calculations
     // Hardcoded constants matching the Hosanna view structure
     const layoutFunction = (host: unknown, fragment: { viewsById: Record<string, unknown> }, data: Record<string, unknown> | undefined, status: unknown) => {
@@ -249,14 +257,14 @@ export class FragmentViewRigView extends BaseExampleScreenView<FragmentViewRigSt
     };
 
     // Register layout callback for data changes
-    this.viewFragmentProvider.registerViewFragmentCallback<ViewFragmentCallbackHandler>(
+    provider.registerViewFragmentCallback<ViewFragmentCallbackHandler>(
       ViewFragmentCallbackType.OnDataChange,
       'layoutVariableWidthFragment',
       layoutFunction as ViewFragmentCallbackHandler
     );
 
     // Register layout callback for mount to ensure initial layout
-    this.viewFragmentProvider.registerViewFragmentCallback<ViewFragmentCallbackHandler>(
+    provider.registerViewFragmentCallback<ViewFragmentCallbackHandler>(
       ViewFragmentCallbackType.OnMount,
       'layoutVariableWidthFragmentOnMount',
       layoutFunction as ViewFragmentCallbackHandler
@@ -444,13 +452,22 @@ export class FragmentViewRigView extends BaseExampleScreenView<FragmentViewRigSt
     });
   }
 
+  private callbackStatusText(): string {
+    return `Mount: ${this.mountCount} | Unmount: ${this.unmountCount} | Status: ${this.statusChangeCount} | Data: ${this.dataChangeCount}`;
+  }
+
+  private refreshCallbackStatus(): void {
+    const label = this.getSubView<LabelView>('fragmentCallbackStatus');
+    if (label) label.text = this.callbackStatusText();
+  }
+
   protected override getViews(): ViewStruct<ViewState>[] {
     return [
       VGroup([
         Label({ text: 'FragmentView Callback Demo' })
           .translation([0, 0]),
 
-        Label({ id: 'fragmentCallbackStatus', text: `Mount: ${this.mountCount} | Unmount: ${this.unmountCount} | Status: ${this.statusChangeCount} | Data: ${this.dataChangeCount}` })
+        Label({ id: 'fragmentCallbackStatus', text: this.callbackStatusText() })
           .translation([0, 60]),
 
         Label({ id: 'fragmentDataTitleStatus', text: `Fragment Title: ${String(this.callbackDemoContent.title ?? '')}` })
